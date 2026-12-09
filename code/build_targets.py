@@ -16,7 +16,7 @@ def num(x):
 
 
 def rows(lines, a, b):
-    """lines a..b (1-based, inclusive) -> {first token: [numbers]}"""
+    """lines a..b (1-based, inclusive): {first token: [numbers]}"""
     out = {}
     for l in lines[a - 1:b]:
         t = l.split()

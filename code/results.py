@@ -1,4 +1,4 @@
-"""Paper 18: apply the frozen PLAN.md rules to analyze.py outputs and write results/results.json (every reported number).
+"""Applies the frozen PLAN.md rules to analyze.py outputs and writes results/results.json (every reported number).
 
 usage: python results.py <out dir> <results.json path>   (reads orig_targets.json, pilot.json, audit.json if present)
 """
@@ -33,7 +33,7 @@ def rnd(x, k=6):
     return None if x is None or (isinstance(x, float) and math.isnan(x)) else (round(x, k) if isinstance(x, float) else x)
 
 
-# ------------------------------------------------------------------ RQ1
+# RQ1
 T = json.load(open("orig_targets.json"))
 rq1 = {"compared": 0, "deviating": 0, "deviations": []}
 S0 = {}
@@ -87,7 +87,7 @@ if os.path.exists("rq1_ties.json"):
     rq1["ties"] = json.load(open("rq1_ties.json"))
 R["rq1"] = rq1
 
-# ------------------------------------------------------------------ RQ2
+# RQ2
 PROP_KEYS = ("connected", "required", "dependent", "toplevel", "gini_in", "lorenz80", "share", "_r2", "depth_share")
 CNT_KEYS = ("table.packages", "table.releases", "table.dependencies", "table.sn_dependencies", "impact5", "changeability",
             "x_index", "count")
@@ -113,7 +113,7 @@ def best_form(r2tab):
 
 
 def compare(a, b):
-    """a = S0 summary, b = other source summary -> list of field comparisons and conclusion-level disagreements."""
+    """a = S0 summary, b = other source summary; field comparisons + conclusion-level disagreements."""
     fa, fb = flat(a), flat(b)
     rows, dis = [], []
     for k, va in fa.items():
@@ -179,7 +179,7 @@ for src, full in (("s1m", "s1w"), ("s2m", "s2w")):
         rq2[src][e] = {k: {"s0": a0.get(k), "full": af.get(k), "matched": am.get(k)} for k in MKEYS}
 R["rq2"] = rq2
 
-# ------------------------------------------------------------------ RQ3
+# RQ3
 def window_fit(s, w):
     s = s[(s.index >= pd.Timestamp(w[0] + "-01")) & (s.index <= pd.Timestamp(w[1] + "-01") + pd.offsets.MonthEnd(0))]
     s = s.dropna()

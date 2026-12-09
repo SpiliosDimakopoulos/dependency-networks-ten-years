@@ -14,11 +14,12 @@ fixed before any new estimate.
 bash reproduce.sh
 ```
 
-Linux, Python 3.11+, root for `apt` (postgresql-client-16, pigz, mawk), about 250 GB free disk under `$P18_DATA`
-(default `/data`), 32 GB RAM, several hours. The script downloads the three sources, extracts them, runs every analysis
-configuration, writes `code/results/results.json` and the figures, and compares the new results file with the published one.
+This needs Linux, Python 3.11+, root for `apt` (postgresql-client-16, pigz, mawk), about 250 GB free disk under `/data`
+and 32 GB RAM; it takes several hours. The script downloads the three sources, extracts them, runs all
+analysis configurations, writes `code/results/results.json` and the figures, then diffs the new results file against the
+published one.
 
-## Contents
+## Files
 
 | Path | What |
 |---|---|
@@ -29,16 +30,17 @@ configuration, writes `code/results/results.json` and the figures, and compares 
 | `code/repro_check.py`, `code/orig_targets.json`, `code/build_targets.py` | RQ-A: comparison with the 805 numbers printed in the original notebooks |
 | `code/rq1_ties.py` | Release-time ties that explain the RQ-A deviations |
 | `code/audit.py` | RQ-B coverage audit |
-| `code/results.py` | Builds `results/results.json`: every number reported in the paper is a key of this file |
+| `code/results.py` | Builds `results/results.json`; every number in the paper is a key of this file |
 | `code/tables.py`, `code/figures.py` | Tables 3-4 and Figures 1-3 |
 | `code/diag_bursts.py` | Exploratory burst diagnostic (plan amendment) |
 | `results/` | Published `results.json`, `audit.json`, `rq1_ties.json` |
 | `outputs/` | Per-configuration, per-ecosystem analysis outputs (monthly series and summaries) |
 | `pilot/` | Load-only pilot counts seen before the plan was frozen |
-| `AI-USE-LOG.jsonl` | Dated log of every use of AI tools in the study |
 
 Source data are not redistributed. S0 is CC BY-NC-SA 4.0; S1 and S2 are CC BY-SA 4.0.
 
 ## Licence
 
 Code: MIT. Derived results and figures: CC BY-NC-SA 4.0 (see `LICENSE`).
+
+AI use: Claude Opus 5.5 (Anthropic) was used for brainstorming, writing and debugging code, and technical writing; OpenAI GPT was used for review.

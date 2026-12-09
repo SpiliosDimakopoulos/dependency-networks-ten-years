@@ -71,7 +71,6 @@ def summarize(out, m0="2012-01", m1="2017-01"):
 
 
 def flat(d, p=""):
-    """Flatten nested dicts to {'a.b.c': value}."""
     o = {}
     for k, v in (d or {}).items():
         kk = f"{p}.{k}" if p else str(k)

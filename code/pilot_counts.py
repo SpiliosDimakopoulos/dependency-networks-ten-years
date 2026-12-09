@@ -1,4 +1,4 @@
-"""Paper 18 pilot: loading checks and counts only (no estimate of any finding).
+"""Pilot: loading checks and counts only (no estimate of any finding).
 
 Reads /data/pq/*.parquet written by extract.py and writes pilot_out/pilot.json and pilot_out/monthly_n.csv.
 """
@@ -24,7 +24,7 @@ def t0():
     return time.time()
 
 
-# Unified release and dependency views (eco, package, version, ts)
+# release and dependency views over all three sources
 con.execute(f"""CREATE OR REPLACE TABLE rel AS
   SELECT 's0' src, eco, package, version, {TS.format(c='time')} ts FROM '{PQ}/s0_releases.parquet'
   UNION ALL SELECT 's1', eco, package, version, {TS.format(c='published')} FROM '{PQ}/s1_releases.parquet'

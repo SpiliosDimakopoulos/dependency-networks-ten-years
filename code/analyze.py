@@ -1,4 +1,4 @@
-"""Paper 18 analysis: every measure of the original two notebooks for one (source, ecosystem, configuration).
+"""Computes every measure of the original two notebooks for one (source, ecosystem, configuration).
 
 usage: python analyze.py <config> <eco>      (configs in CONFIGS below; output in out/<config>/<eco>.json)
 
@@ -54,7 +54,6 @@ def describe(a):
 
 
 def r2_table(series):
-    """evolution_linlog_regressions on one series -> {form: {'r2':..., 'slope':...}}."""
     df = series.dropna().to_frame("v").astype(float)
     if len(df) < 3:
         return None
@@ -63,7 +62,6 @@ def r2_table(series):
                    "intercept": float(raw.loc[form, "v"].params.iloc[1])} for form in raw.index}
 
 
-# ------------------------------------------------------------------ activity
 def activity(c, years, first_month, last_month):
     A = {}
     A["packages"] = c.execute("SELECT count(DISTINCT pid) FROM rel").fetchone()[0]
@@ -148,7 +146,6 @@ def survival(c, since=None):
     return out
 
 
-# ------------------------------------------------------------------ graphs
 def graph_month(g, ecount, with_tr, snapshot_detail):
     G = {"vcount": g.vcount(), "ecount": ecount}
     if g.vcount() == 0:
@@ -201,7 +198,6 @@ def tr_months(rule, dates):
 
 
 def detail_months(dates):
-    """Snapshots with the full distribution detail: every January 1 and the last month."""
     return {m for m, d in enumerate(dates) if d.month == 1} | {len(dates) - 1}
 
 

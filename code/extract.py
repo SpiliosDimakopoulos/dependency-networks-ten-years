@@ -1,4 +1,4 @@
-"""Paper 18 extraction: download the three public sources and write per-source Parquet extracts for seven ecosystems.
+"""Download the three public sources and write per-source Parquet extracts for seven ecosystems.
 
 S0  Zenodo 1109685 (Decan, Mens & Grosjean 2019 package): data/<eco>/{packages,dependencies}.csv.gz
 S1  Zenodo 3626071 (Libraries.io open data 1.6.0, 2020-01-12): versions + dependencies CSV inside one tar.gz
@@ -39,7 +39,7 @@ def duck():
     return con
 
 
-# ---------------- S0 ----------------
+# S0
 def s0():
     if os.path.exists(f"{PQ}/s0_deps.parquet"):
         return
@@ -67,7 +67,7 @@ def s0():
     log("S0 done")
 
 
-# ---------------- S1 ----------------
+# S1
 def s1():
     if os.path.exists(f"{PQ}/s1_deps.parquet"):
         return
@@ -118,7 +118,7 @@ def s1():
     shutil.rmtree(raw)
 
 
-# ---------------- S2 ----------------
+# S2
 def s2():
     if os.path.exists(f"{PQ}/s2_deps.parquet"):
         return

@@ -32,7 +32,6 @@ PANDAS_NA = ['', '#N/A', '#N/A N/A', '#NA', '-1.#IND', '-1.#QNAN', '-NaN', '-nan
 NA_SQL = "(" + ", ".join("'" + x + "'" for x in PANDAS_NA) + ")"
 
 
-# ------------------------------------------------------------------ loaders
 class Source:
     """One data source; returns per-ecosystem releases (package, version, t) and dependency rows (package, version, dependency)."""
 
@@ -106,7 +105,6 @@ class Source:
         return c
 
 
-# ------------------------------------------------------------------ snapshots
 def month_starts(start, end):
     return pd.date_range(start, end, freq="MS")
 
@@ -188,7 +186,7 @@ def transitive(g, n_in, n_out):
     return tr_in, tr_out
 
 
-# ------------------------------------------------------------------ statistics (verbatim semantics)
+# statistics, same semantics as the original notebooks
 def evolution_regression(df, xlog=False, ylog=False, return_raw=False):
     results = collections.OrderedDict()
     for column in df.columns:
