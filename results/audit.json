@@ -1,0 +1,2553 @@
+{
+ "coverage_s0": [
+  {
+   "other": "s1",
+   "eco": "cargo",
+   "year": 2014,
+   "n": 1843,
+   "matched": 1843,
+   "same_day": 1843,
+   "s0_with_deps": 826,
+   "both_with_deps": 826
+  },
+  {
+   "other": "s1",
+   "eco": "cargo",
+   "year": 2015,
+   "n": 18148,
+   "matched": 18145,
+   "same_day": 18145,
+   "s0_with_deps": 13414,
+   "both_with_deps": 13413
+  },
+  {
+   "other": "s1",
+   "eco": "cargo",
+   "year": 2016,
+   "n": 20541,
+   "matched": 20539,
+   "same_day": 20539,
+   "s0_with_deps": 16843,
+   "both_with_deps": 16843
+  },
+  {
+   "other": "s1",
+   "eco": "cpan",
+   "year": 2012,
+   "n": 20322,
+   "matched": 20322,
+   "same_day": 20322,
+   "s0_with_deps": 17882,
+   "both_with_deps": 17882
+  },
+  {
+   "other": "s1",
+   "eco": "cpan",
+   "year": 2013,
+   "n": 23098,
+   "matched": 23096,
+   "same_day": 23096,
+   "s0_with_deps": 21151,
+   "both_with_deps": 21151
+  },
+  {
+   "other": "s1",
+   "eco": "cpan",
+   "year": 2014,
+   "n": 25817,
+   "matched": 25817,
+   "same_day": 25817,
+   "s0_with_deps": 23772,
+   "both_with_deps": 23772
+  },
+  {
+   "other": "s1",
+   "eco": "cpan",
+   "year": 2015,
+   "n": 22440,
+   "matched": 22440,
+   "same_day": 22440,
+   "s0_with_deps": 20479,
+   "both_with_deps": 20479
+  },
+  {
+   "other": "s1",
+   "eco": "cpan",
+   "year": 2016,
+   "n": 19224,
+   "matched": 19222,
+   "same_day": 19222,
+   "s0_with_deps": 17517,
+   "both_with_deps": 17513
+  },
+  {
+   "other": "s1",
+   "eco": "cran",
+   "year": 2012,
+   "n": 6694,
+   "matched": 6041,
+   "same_day": 6036,
+   "s0_with_deps": 4545,
+   "both_with_deps": 3970
+  },
+  {
+   "other": "s1",
+   "eco": "cran",
+   "year": 2013,
+   "n": 6672,
+   "matched": 6341,
+   "same_day": 6340,
+   "s0_with_deps": 4720,
+   "both_with_deps": 4386
+  },
+  {
+   "other": "s1",
+   "eco": "cran",
+   "year": 2014,
+   "n": 7240,
+   "matched": 7117,
+   "same_day": 7114,
+   "s0_with_deps": 5415,
+   "both_with_deps": 5203
+  },
+  {
+   "other": "s1",
+   "eco": "cran",
+   "year": 2015,
+   "n": 8119,
+   "matched": 8098,
+   "same_day": 8082,
+   "s0_with_deps": 6358,
+   "both_with_deps": 6247
+  },
+  {
+   "other": "s1",
+   "eco": "cran",
+   "year": 2016,
+   "n": 9756,
+   "matched": 9755,
+   "same_day": 9648,
+   "s0_with_deps": 8054,
+   "both_with_deps": 7989
+  },
+  {
+   "other": "s1",
+   "eco": "npm",
+   "year": 2012,
+   "n": 68936,
+   "matched": 68933,
+   "same_day": 68933,
+   "s0_with_deps": 45834,
+   "both_with_deps": 45834
+  },
+  {
+   "other": "s1",
+   "eco": "npm",
+   "year": 2013,
+   "n": 174280,
+   "matched": 174244,
+   "same_day": 174244,
+   "s0_with_deps": 124580,
+   "both_with_deps": 124562
+  },
+  {
+   "other": "s1",
+   "eco": "npm",
+   "year": 2014,
+   "n": 389679,
+   "matched": 389538,
+   "same_day": 389538,
+   "s0_with_deps": 286833,
+   "both_with_deps": 286737
+  },
+  {
+   "other": "s1",
+   "eco": "npm",
+   "year": 2015,
+   "n": 716194,
+   "matched": 715478,
+   "same_day": 715478,
+   "s0_with_deps": 533564,
+   "both_with_deps": 533028
+  },
+  {
+   "other": "s1",
+   "eco": "npm",
+   "year": 2016,
+   "n": 1273324,
+   "matched": 1269045,
+   "same_day": 1269045,
+   "s0_with_deps": 901577,
+   "both_with_deps": 898383
+  },
+  {
+   "other": "s1",
+   "eco": "nuget",
+   "year": 2012,
+   "n": 47058,
+   "matched": 47058,
+   "same_day": 46840,
+   "s0_with_deps": 25257,
+   "both_with_deps": 25257
+  },
+  {
+   "other": "s1",
+   "eco": "nuget",
+   "year": 2013,
+   "n": 99290,
+   "matched": 99290,
+   "same_day": 99006,
+   "s0_with_deps": 58147,
+   "both_with_deps": 58147
+  },
+  {
+   "other": "s1",
+   "eco": "nuget",
+   "year": 2014,
+   "n": 148202,
+   "matched": 148202,
+   "same_day": 147771,
+   "s0_with_deps": 94373,
+   "both_with_deps": 94373
+  },
+  {
+   "other": "s1",
+   "eco": "nuget",
+   "year": 2015,
+   "n": 205964,
+   "matched": 205964,
+   "same_day": 205628,
+   "s0_with_deps": 131400,
+   "both_with_deps": 131400
+  },
+  {
+   "other": "s1",
+   "eco": "nuget",
+   "year": 2016,
+   "n": 330062,
+   "matched": 329006,
+   "same_day": 327024,
+   "s0_with_deps": 200095,
+   "both_with_deps": 200066
+  },
+  {
+   "other": "s1",
+   "eco": "packagist",
+   "year": 2012,
+   "n": 12872,
+   "matched": 12347,
+   "same_day": 12347,
+   "s0_with_deps": 8230,
+   "both_with_deps": 7811
+  },
+  {
+   "other": "s1",
+   "eco": "packagist",
+   "year": 2013,
+   "n": 53517,
+   "matched": 51585,
+   "same_day": 51585,
+   "s0_with_deps": 38254,
+   "both_with_deps": 36784
+  },
+  {
+   "other": "s1",
+   "eco": "packagist",
+   "year": 2014,
+   "n": 105149,
+   "matched": 101325,
+   "same_day": 101325,
+   "s0_with_deps": 79502,
+   "both_with_deps": 76474
+  },
+  {
+   "other": "s1",
+   "eco": "packagist",
+   "year": 2015,
+   "n": 198710,
+   "matched": 190760,
+   "same_day": 190760,
+   "s0_with_deps": 155946,
+   "both_with_deps": 149559
+  },
+  {
+   "other": "s1",
+   "eco": "packagist",
+   "year": 2016,
+   "n": 230713,
+   "matched": 223594,
+   "same_day": 223592,
+   "s0_with_deps": 181534,
+   "both_with_deps": 175807
+  },
+  {
+   "other": "s1",
+   "eco": "rubygems",
+   "year": 2012,
+   "n": 95558,
+   "matched": 95558,
+   "same_day": 95558,
+   "s0_with_deps": 69092,
+   "both_with_deps": 69092
+  },
+  {
+   "other": "s1",
+   "eco": "rubygems",
+   "year": 2013,
+   "n": 115280,
+   "matched": 115280,
+   "same_day": 115280,
+   "s0_with_deps": 83896,
+   "both_with_deps": 83896
+  },
+  {
+   "other": "s1",
+   "eco": "rubygems",
+   "year": 2014,
+   "n": 144550,
+   "matched": 144550,
+   "same_day": 144550,
+   "s0_with_deps": 101696,
+   "both_with_deps": 101696
+  },
+  {
+   "other": "s1",
+   "eco": "rubygems",
+   "year": 2015,
+   "n": 128946,
+   "matched": 128946,
+   "same_day": 128946,
+   "s0_with_deps": 95887,
+   "both_with_deps": 95887
+  },
+  {
+   "other": "s1",
+   "eco": "rubygems",
+   "year": 2016,
+   "n": 118535,
+   "matched": 118533,
+   "same_day": 118533,
+   "s0_with_deps": 86882,
+   "both_with_deps": 86882
+  },
+  {
+   "other": "s2",
+   "eco": "cargo",
+   "year": 2014,
+   "n": 1843,
+   "matched": 1841,
+   "same_day": 1841,
+   "s0_with_deps": 826,
+   "both_with_deps": 826
+  },
+  {
+   "other": "s2",
+   "eco": "cargo",
+   "year": 2015,
+   "n": 18148,
+   "matched": 18087,
+   "same_day": 18081,
+   "s0_with_deps": 13414,
+   "both_with_deps": 13380
+  },
+  {
+   "other": "s2",
+   "eco": "cargo",
+   "year": 2016,
+   "n": 20541,
+   "matched": 20525,
+   "same_day": 20522,
+   "s0_with_deps": 16843,
+   "both_with_deps": 16828
+  },
+  {
+   "other": "s2",
+   "eco": "cpan",
+   "year": 2012,
+   "n": 20322,
+   "matched": 19865,
+   "same_day": 19749,
+   "s0_with_deps": 17882,
+   "both_with_deps": 17599
+  },
+  {
+   "other": "s2",
+   "eco": "cpan",
+   "year": 2013,
+   "n": 23098,
+   "matched": 22505,
+   "same_day": 22391,
+   "s0_with_deps": 21151,
+   "both_with_deps": 20703
+  },
+  {
+   "other": "s2",
+   "eco": "cpan",
+   "year": 2014,
+   "n": 25817,
+   "matched": 24867,
+   "same_day": 24756,
+   "s0_with_deps": 23772,
+   "both_with_deps": 22939
+  },
+  {
+   "other": "s2",
+   "eco": "cpan",
+   "year": 2015,
+   "n": 22440,
+   "matched": 20466,
+   "same_day": 20369,
+   "s0_with_deps": 20479,
+   "both_with_deps": 18886
+  },
+  {
+   "other": "s2",
+   "eco": "cpan",
+   "year": 2016,
+   "n": 19224,
+   "matched": 18082,
+   "same_day": 17823,
+   "s0_with_deps": 17517,
+   "both_with_deps": 16488
+  },
+  {
+   "other": "s2",
+   "eco": "cran",
+   "year": 2012,
+   "n": 6694,
+   "matched": 5168,
+   "same_day": 5163,
+   "s0_with_deps": 4545,
+   "both_with_deps": 3361
+  },
+  {
+   "other": "s2",
+   "eco": "cran",
+   "year": 2013,
+   "n": 6672,
+   "matched": 5509,
+   "same_day": 5508,
+   "s0_with_deps": 4720,
+   "both_with_deps": 3774
+  },
+  {
+   "other": "s2",
+   "eco": "cran",
+   "year": 2014,
+   "n": 7240,
+   "matched": 6251,
+   "same_day": 6247,
+   "s0_with_deps": 5415,
+   "both_with_deps": 4554
+  },
+  {
+   "other": "s2",
+   "eco": "cran",
+   "year": 2015,
+   "n": 8119,
+   "matched": 7188,
+   "same_day": 7187,
+   "s0_with_deps": 6358,
+   "both_with_deps": 5534
+  },
+  {
+   "other": "s2",
+   "eco": "cran",
+   "year": 2016,
+   "n": 9756,
+   "matched": 8704,
+   "same_day": 8695,
+   "s0_with_deps": 8054,
+   "both_with_deps": 7082
+  },
+  {
+   "other": "s2",
+   "eco": "npm",
+   "year": 2012,
+   "n": 68936,
+   "matched": 66203,
+   "same_day": 66201,
+   "s0_with_deps": 45834,
+   "both_with_deps": 45251
+  },
+  {
+   "other": "s2",
+   "eco": "npm",
+   "year": 2013,
+   "n": 174280,
+   "matched": 167343,
+   "same_day": 167320,
+   "s0_with_deps": 124580,
+   "both_with_deps": 122355
+  },
+  {
+   "other": "s2",
+   "eco": "npm",
+   "year": 2014,
+   "n": 389679,
+   "matched": 366094,
+   "same_day": 366047,
+   "s0_with_deps": 286833,
+   "both_with_deps": 277561
+  },
+  {
+   "other": "s2",
+   "eco": "npm",
+   "year": 2015,
+   "n": 716194,
+   "matched": 659705,
+   "same_day": 659223,
+   "s0_with_deps": 533564,
+   "both_with_deps": 495969
+  },
+  {
+   "other": "s2",
+   "eco": "npm",
+   "year": 2016,
+   "n": 1273324,
+   "matched": 1192176,
+   "same_day": 1192046,
+   "s0_with_deps": 901577,
+   "both_with_deps": 847524
+  },
+  {
+   "other": "s2",
+   "eco": "nuget",
+   "year": 2012,
+   "n": 47058,
+   "matched": 47055,
+   "same_day": 34899,
+   "s0_with_deps": 25257,
+   "both_with_deps": 25257
+  },
+  {
+   "other": "s2",
+   "eco": "nuget",
+   "year": 2013,
+   "n": 99290,
+   "matched": 99259,
+   "same_day": 75734,
+   "s0_with_deps": 58147,
+   "both_with_deps": 58135
+  },
+  {
+   "other": "s2",
+   "eco": "nuget",
+   "year": 2014,
+   "n": 148202,
+   "matched": 148138,
+   "same_day": 109578,
+   "s0_with_deps": 94373,
+   "both_with_deps": 94334
+  },
+  {
+   "other": "s2",
+   "eco": "nuget",
+   "year": 2015,
+   "n": 205964,
+   "matched": 205786,
+   "same_day": 158242,
+   "s0_with_deps": 131400,
+   "both_with_deps": 131345
+  },
+  {
+   "other": "s2",
+   "eco": "nuget",
+   "year": 2016,
+   "n": 330062,
+   "matched": 328366,
+   "same_day": 218959,
+   "s0_with_deps": 200095,
+   "both_with_deps": 199652
+  },
+  {
+   "other": "s2",
+   "eco": "packagist",
+   "year": 2012,
+   "n": 12872,
+   "matched": 10323,
+   "same_day": 10155,
+   "s0_with_deps": 8230,
+   "both_with_deps": 6580
+  },
+  {
+   "other": "s2",
+   "eco": "packagist",
+   "year": 2013,
+   "n": 53517,
+   "matched": 43490,
+   "same_day": 42798,
+   "s0_with_deps": 38254,
+   "both_with_deps": 31007
+  },
+  {
+   "other": "s2",
+   "eco": "packagist",
+   "year": 2014,
+   "n": 105149,
+   "matched": 84672,
+   "same_day": 84228,
+   "s0_with_deps": 79502,
+   "both_with_deps": 64541
+  },
+  {
+   "other": "s2",
+   "eco": "packagist",
+   "year": 2015,
+   "n": 198710,
+   "matched": 150190,
+   "same_day": 148063,
+   "s0_with_deps": 155946,
+   "both_with_deps": 119365
+  },
+  {
+   "other": "s2",
+   "eco": "packagist",
+   "year": 2016,
+   "n": 230713,
+   "matched": 182355,
+   "same_day": 179888,
+   "s0_with_deps": 181534,
+   "both_with_deps": 144359
+  },
+  {
+   "other": "s2",
+   "eco": "rubygems",
+   "year": 2012,
+   "n": 95558,
+   "matched": 93903,
+   "same_day": 93789,
+   "s0_with_deps": 69092,
+   "both_with_deps": 68086
+  },
+  {
+   "other": "s2",
+   "eco": "rubygems",
+   "year": 2013,
+   "n": 115280,
+   "matched": 112203,
+   "same_day": 112154,
+   "s0_with_deps": 83896,
+   "both_with_deps": 82203
+  },
+  {
+   "other": "s2",
+   "eco": "rubygems",
+   "year": 2014,
+   "n": 144550,
+   "matched": 140535,
+   "same_day": 140527,
+   "s0_with_deps": 101696,
+   "both_with_deps": 99749
+  },
+  {
+   "other": "s2",
+   "eco": "rubygems",
+   "year": 2015,
+   "n": 128946,
+   "matched": 117958,
+   "same_day": 117958,
+   "s0_with_deps": 95887,
+   "both_with_deps": 89854
+  },
+  {
+   "other": "s2",
+   "eco": "rubygems",
+   "year": 2016,
+   "n": 118535,
+   "matched": 105694,
+   "same_day": 105694,
+   "s0_with_deps": 86882,
+   "both_with_deps": 78119
+  }
+ ],
+ "s2_years": [
+  {
+   "eco": "cargo",
+   "year": 2014,
+   "n": 1841,
+   "dated": 1841,
+   "with_deps": 890
+  },
+  {
+   "eco": "cargo",
+   "year": 2015,
+   "n": 18084,
+   "dated": 18084,
+   "with_deps": 14157
+  },
+  {
+   "eco": "cargo",
+   "year": 2016,
+   "n": 20503,
+   "dated": 20503,
+   "with_deps": 17562
+  },
+  {
+   "eco": "cargo",
+   "year": 2017,
+   "n": 34069,
+   "dated": 34069,
+   "with_deps": 29648
+  },
+  {
+   "eco": "cargo",
+   "year": 2018,
+   "n": 48112,
+   "dated": 48112,
+   "with_deps": 42268
+  },
+  {
+   "eco": "cargo",
+   "year": 2019,
+   "n": 73141,
+   "dated": 73141,
+   "with_deps": 64305
+  },
+  {
+   "eco": "cargo",
+   "year": 2020,
+   "n": 119720,
+   "dated": 119720,
+   "with_deps": 109271
+  },
+  {
+   "eco": "cargo",
+   "year": 2021,
+   "n": 153223,
+   "dated": 153223,
+   "with_deps": 140363
+  },
+  {
+   "eco": "cargo",
+   "year": 2022,
+   "n": 217151,
+   "dated": 217151,
+   "with_deps": 200318
+  },
+  {
+   "eco": "cargo",
+   "year": 2023,
+   "n": 304010,
+   "dated": 304010,
+   "with_deps": 285550
+  },
+  {
+   "eco": "cargo",
+   "year": 2024,
+   "n": 386299,
+   "dated": 386299,
+   "with_deps": 367869
+  },
+  {
+   "eco": "cargo",
+   "year": 2025,
+   "n": 511445,
+   "dated": 511445,
+   "with_deps": 490380
+  },
+  {
+   "eco": "cpan",
+   "year": 2012,
+   "n": 20240,
+   "dated": 20240,
+   "with_deps": 19132
+  },
+  {
+   "eco": "cpan",
+   "year": 2013,
+   "n": 23347,
+   "dated": 23347,
+   "with_deps": 22589
+  },
+  {
+   "eco": "cpan",
+   "year": 2014,
+   "n": 24943,
+   "dated": 24943,
+   "with_deps": 23904
+  },
+  {
+   "eco": "cpan",
+   "year": 2015,
+   "n": 20474,
+   "dated": 20474,
+   "with_deps": 19690
+  },
+  {
+   "eco": "cpan",
+   "year": 2016,
+   "n": 18147,
+   "dated": 18147,
+   "with_deps": 17171
+  },
+  {
+   "eco": "cpan",
+   "year": 2017,
+   "n": 15357,
+   "dated": 15357,
+   "with_deps": 14790
+  },
+  {
+   "eco": "cpan",
+   "year": 2018,
+   "n": 13637,
+   "dated": 13637,
+   "with_deps": 13166
+  },
+  {
+   "eco": "cpan",
+   "year": 2019,
+   "n": 11634,
+   "dated": 11634,
+   "with_deps": 11123
+  },
+  {
+   "eco": "cpan",
+   "year": 2020,
+   "n": 12125,
+   "dated": 12125,
+   "with_deps": 11682
+  },
+  {
+   "eco": "cpan",
+   "year": 2021,
+   "n": 10142,
+   "dated": 10142,
+   "with_deps": 9701
+  },
+  {
+   "eco": "cpan",
+   "year": 2022,
+   "n": 9402,
+   "dated": 9402,
+   "with_deps": 9162
+  },
+  {
+   "eco": "cpan",
+   "year": 2023,
+   "n": 9454,
+   "dated": 9454,
+   "with_deps": 9259
+  },
+  {
+   "eco": "cpan",
+   "year": 2024,
+   "n": 9277,
+   "dated": 9277,
+   "with_deps": 8945
+  },
+  {
+   "eco": "cpan",
+   "year": 2025,
+   "n": 8209,
+   "dated": 8209,
+   "with_deps": 7980
+  },
+  {
+   "eco": "cran",
+   "year": 2012,
+   "n": 5167,
+   "dated": 5167,
+   "with_deps": 4545
+  },
+  {
+   "eco": "cran",
+   "year": 2013,
+   "n": 5508,
+   "dated": 5508,
+   "with_deps": 4980
+  },
+  {
+   "eco": "cran",
+   "year": 2014,
+   "n": 6247,
+   "dated": 6247,
+   "with_deps": 5714
+  },
+  {
+   "eco": "cran",
+   "year": 2015,
+   "n": 7187,
+   "dated": 7187,
+   "with_deps": 6783
+  },
+  {
+   "eco": "cran",
+   "year": 2016,
+   "n": 8695,
+   "dated": 8695,
+   "with_deps": 8336
+  },
+  {
+   "eco": "cran",
+   "year": 2017,
+   "n": 10080,
+   "dated": 10080,
+   "with_deps": 9809
+  },
+  {
+   "eco": "cran",
+   "year": 2018,
+   "n": 11342,
+   "dated": 11342,
+   "with_deps": 11082
+  },
+  {
+   "eco": "cran",
+   "year": 2019,
+   "n": 12163,
+   "dated": 12163,
+   "with_deps": 11969
+  },
+  {
+   "eco": "cran",
+   "year": 2020,
+   "n": 14889,
+   "dated": 14889,
+   "with_deps": 14678
+  },
+  {
+   "eco": "cran",
+   "year": 2021,
+   "n": 14717,
+   "dated": 14717,
+   "with_deps": 14507
+  },
+  {
+   "eco": "cran",
+   "year": 2022,
+   "n": 15292,
+   "dated": 15292,
+   "with_deps": 13683
+  },
+  {
+   "eco": "cran",
+   "year": 2023,
+   "n": 15213,
+   "dated": 15213,
+   "with_deps": 13164
+  },
+  {
+   "eco": "cran",
+   "year": 2024,
+   "n": 13934,
+   "dated": 13934,
+   "with_deps": 11682
+  },
+  {
+   "eco": "cran",
+   "year": 2025,
+   "n": 15534,
+   "dated": 15534,
+   "with_deps": 9679
+  },
+  {
+   "eco": "npm",
+   "year": 2012,
+   "n": 66580,
+   "dated": 66580,
+   "with_deps": 55742
+  },
+  {
+   "eco": "npm",
+   "year": 2013,
+   "n": 167692,
+   "dated": 167692,
+   "with_deps": 147213
+  },
+  {
+   "eco": "npm",
+   "year": 2014,
+   "n": 366057,
+   "dated": 366057,
+   "with_deps": 328241
+  },
+  {
+   "eco": "npm",
+   "year": 2015,
+   "n": 659829,
+   "dated": 659829,
+   "with_deps": 590551
+  },
+  {
+   "eco": "npm",
+   "year": 2016,
+   "n": 1202340,
+   "dated": 1202340,
+   "with_deps": 1033858
+  },
+  {
+   "eco": "npm",
+   "year": 2017,
+   "n": 1901706,
+   "dated": 1901706,
+   "with_deps": 1663159
+  },
+  {
+   "eco": "npm",
+   "year": 2018,
+   "n": 2809876,
+   "dated": 2809876,
+   "with_deps": 2534004
+  },
+  {
+   "eco": "npm",
+   "year": 2019,
+   "n": 3946923,
+   "dated": 3946923,
+   "with_deps": 3570896
+  },
+  {
+   "eco": "npm",
+   "year": 2020,
+   "n": 5453141,
+   "dated": 5453141,
+   "with_deps": 4760782
+  },
+  {
+   "eco": "npm",
+   "year": 2021,
+   "n": 6139562,
+   "dated": 6139562,
+   "with_deps": 5560592
+  },
+  {
+   "eco": "npm",
+   "year": 2022,
+   "n": 7747736,
+   "dated": 7741872,
+   "with_deps": 7027578
+  },
+  {
+   "eco": "npm",
+   "year": 2023,
+   "n": 10512191,
+   "dated": 10512191,
+   "with_deps": 8696321
+  },
+  {
+   "eco": "npm",
+   "year": 2024,
+   "n": 11377909,
+   "dated": 11377909,
+   "with_deps": 10482565
+  },
+  {
+   "eco": "npm",
+   "year": 2025,
+   "n": 10403779,
+   "dated": 10403779,
+   "with_deps": 9136590
+  },
+  {
+   "eco": "nuget",
+   "year": 2012,
+   "n": 34262,
+   "dated": 34262,
+   "with_deps": 21566
+  },
+  {
+   "eco": "nuget",
+   "year": 2013,
+   "n": 74942,
+   "dated": 74942,
+   "with_deps": 53088
+  },
+  {
+   "eco": "nuget",
+   "year": 2014,
+   "n": 108337,
+   "dated": 108337,
+   "with_deps": 79237
+  },
+  {
+   "eco": "nuget",
+   "year": 2015,
+   "n": 157307,
+   "dated": 157307,
+   "with_deps": 112418
+  },
+  {
+   "eco": "nuget",
+   "year": 2016,
+   "n": 220329,
+   "dated": 220329,
+   "with_deps": 162862
+  },
+  {
+   "eco": "nuget",
+   "year": 2017,
+   "n": 312387,
+   "dated": 312387,
+   "with_deps": 245962
+  },
+  {
+   "eco": "nuget",
+   "year": 2018,
+   "n": 384591,
+   "dated": 384591,
+   "with_deps": 310985
+  },
+  {
+   "eco": "nuget",
+   "year": 2019,
+   "n": 546440,
+   "dated": 546440,
+   "with_deps": 460329
+  },
+  {
+   "eco": "nuget",
+   "year": 2020,
+   "n": 812225,
+   "dated": 812225,
+   "with_deps": 694323
+  },
+  {
+   "eco": "nuget",
+   "year": 2021,
+   "n": 990539,
+   "dated": 990539,
+   "with_deps": 843687
+  },
+  {
+   "eco": "nuget",
+   "year": 2022,
+   "n": 1273678,
+   "dated": 1273678,
+   "with_deps": 1102192
+  },
+  {
+   "eco": "nuget",
+   "year": 2023,
+   "n": 1553706,
+   "dated": 1553706,
+   "with_deps": 1350232
+  },
+  {
+   "eco": "nuget",
+   "year": 2024,
+   "n": 1974549,
+   "dated": 1974549,
+   "with_deps": 1735815
+  },
+  {
+   "eco": "nuget",
+   "year": 2025,
+   "n": 2290494,
+   "dated": 2290494,
+   "with_deps": 2023547
+  },
+  {
+   "eco": "packagist",
+   "year": 2012,
+   "n": 16906,
+   "dated": 16906,
+   "with_deps": 11506
+  },
+  {
+   "eco": "packagist",
+   "year": 2013,
+   "n": 63547,
+   "dated": 63547,
+   "with_deps": 51615
+  },
+  {
+   "eco": "packagist",
+   "year": 2014,
+   "n": 123926,
+   "dated": 123926,
+   "with_deps": 108993
+  },
+  {
+   "eco": "packagist",
+   "year": 2015,
+   "n": 216871,
+   "dated": 216871,
+   "with_deps": 195759
+  },
+  {
+   "eco": "packagist",
+   "year": 2016,
+   "n": 283004,
+   "dated": 283004,
+   "with_deps": 253778
+  },
+  {
+   "eco": "packagist",
+   "year": 2017,
+   "n": 338990,
+   "dated": 338990,
+   "with_deps": 307279
+  },
+  {
+   "eco": "packagist",
+   "year": 2018,
+   "n": 362213,
+   "dated": 362213,
+   "with_deps": 328270
+  },
+  {
+   "eco": "packagist",
+   "year": 2019,
+   "n": 463961,
+   "dated": 463961,
+   "with_deps": 427800
+  },
+  {
+   "eco": "packagist",
+   "year": 2020,
+   "n": 471012,
+   "dated": 471012,
+   "with_deps": 435982
+  },
+  {
+   "eco": "packagist",
+   "year": 2021,
+   "n": 438938,
+   "dated": 438938,
+   "with_deps": 400294
+  },
+  {
+   "eco": "packagist",
+   "year": 2022,
+   "n": 446470,
+   "dated": 440315,
+   "with_deps": 407270
+  },
+  {
+   "eco": "packagist",
+   "year": 2023,
+   "n": 461976,
+   "dated": 461976,
+   "with_deps": 427201
+  },
+  {
+   "eco": "packagist",
+   "year": 2024,
+   "n": 466049,
+   "dated": 466049,
+   "with_deps": 431614
+  },
+  {
+   "eco": "packagist",
+   "year": 2025,
+   "n": 432133,
+   "dated": 432133,
+   "with_deps": 405394
+  },
+  {
+   "eco": "rubygems",
+   "year": 2012,
+   "n": 95757,
+   "dated": 95757,
+   "with_deps": 80327
+  },
+  {
+   "eco": "rubygems",
+   "year": 2013,
+   "n": 113820,
+   "dated": 113820,
+   "with_deps": 100006
+  },
+  {
+   "eco": "rubygems",
+   "year": 2014,
+   "n": 142109,
+   "dated": 142109,
+   "with_deps": 120741
+  },
+  {
+   "eco": "rubygems",
+   "year": 2015,
+   "n": 119986,
+   "dated": 119986,
+   "with_deps": 110078
+  },
+  {
+   "eco": "rubygems",
+   "year": 2016,
+   "n": 108060,
+   "dated": 108060,
+   "with_deps": 99688
+  },
+  {
+   "eco": "rubygems",
+   "year": 2017,
+   "n": 97076,
+   "dated": 97076,
+   "with_deps": 89969
+  },
+  {
+   "eco": "rubygems",
+   "year": 2018,
+   "n": 86743,
+   "dated": 86743,
+   "with_deps": 80933
+  },
+  {
+   "eco": "rubygems",
+   "year": 2019,
+   "n": 92547,
+   "dated": 92547,
+   "with_deps": 82948
+  },
+  {
+   "eco": "rubygems",
+   "year": 2020,
+   "n": 81251,
+   "dated": 81251,
+   "with_deps": 71349
+  },
+  {
+   "eco": "rubygems",
+   "year": 2021,
+   "n": 86266,
+   "dated": 86266,
+   "with_deps": 75930
+  },
+  {
+   "eco": "rubygems",
+   "year": 2022,
+   "n": 126740,
+   "dated": 126740,
+   "with_deps": 114529
+  },
+  {
+   "eco": "rubygems",
+   "year": 2023,
+   "n": 140906,
+   "dated": 140906,
+   "with_deps": 126025
+  },
+  {
+   "eco": "rubygems",
+   "year": 2024,
+   "n": 155462,
+   "dated": 155462,
+   "with_deps": 140886
+  },
+  {
+   "eco": "rubygems",
+   "year": 2025,
+   "n": 114599,
+   "dated": 114599,
+   "with_deps": 100945
+  }
+ ],
+ "handcheck": {
+  "cargo": {
+   "candidates": 49,
+   "sampled": 20,
+   "items": [
+    {
+     "package": "unreliable-message",
+     "version": "0.0.6",
+     "missing_in_s2": true,
+     "registry": "gone",
+     "n_deps": null,
+     "class": "version gone"
+    },
+    {
+     "package": "chess",
+     "version": "0.1.1",
+     "missing_in_s2": true,
+     "registry": "gone",
+     "n_deps": null,
+     "class": "version gone"
+    },
+    {
+     "package": "gobject-2_0-sys",
+     "version": "0.0.5",
+     "missing_in_s2": true,
+     "registry": "gone",
+     "n_deps": null,
+     "class": "version gone"
+    },
+    {
+     "package": "maidsafe_sodiumoxide",
+     "version": "0.0.10",
+     "missing_in_s2": true,
+     "registry": "gone",
+     "n_deps": null,
+     "class": "version gone"
+    },
+    {
+     "package": "gobject-2_0-sys",
+     "version": "0.0.3",
+     "missing_in_s2": true,
+     "registry": "gone",
+     "n_deps": null,
+     "class": "version gone"
+    },
+    {
+     "package": "docker",
+     "version": "0.0.27",
+     "missing_in_s2": true,
+     "registry": "gone",
+     "n_deps": null,
+     "class": "version gone"
+    },
+    {
+     "package": "maidsafe_libsodium_sys",
+     "version": "0.0.7",
+     "missing_in_s2": true,
+     "registry": "gone",
+     "n_deps": null,
+     "class": "version gone"
+    },
+    {
+     "package": "glib-2_0-sys",
+     "version": "0.2.0",
+     "missing_in_s2": true,
+     "registry": "gone",
+     "n_deps": null,
+     "class": "version gone"
+    },
+    {
+     "package": "glib-2_0-sys",
+     "version": "0.1.1",
+     "missing_in_s2": true,
+     "registry": "gone",
+     "n_deps": null,
+     "class": "version gone"
+    },
+    {
+     "package": "rusty-machine",
+     "version": "0.5.0",
+     "missing_in_s2": true,
+     "registry": "gone",
+     "n_deps": null,
+     "class": "version gone"
+    },
+    {
+     "package": "malloc_buf",
+     "version": "0.0.6",
+     "missing_in_s2": false,
+     "registry": "found",
+     "n_deps": 1,
+     "class": "registry lists dependencies"
+    },
+    {
+     "package": "llvm_sys",
+     "version": "0.1.3",
+     "missing_in_s2": true,
+     "registry": "found",
+     "n_deps": 2,
+     "class": "registry lists dependencies"
+    },
+    {
+     "package": "to_directory",
+     "version": "2.0.1",
+     "missing_in_s2": true,
+     "registry": "gone",
+     "n_deps": null,
+     "class": "version gone"
+    },
+    {
+     "package": "llvm_sys",
+     "version": "0.1.0",
+     "missing_in_s2": true,
+     "registry": "gone",
+     "n_deps": null,
+     "class": "version gone"
+    },
+    {
+     "package": "gobject-2_0-sys",
+     "version": "0.0.2",
+     "missing_in_s2": true,
+     "registry": "gone",
+     "n_deps": null,
+     "class": "version gone"
+    },
+    {
+     "package": "maidsafe_libsodium_sys",
+     "version": "0.0.8",
+     "missing_in_s2": true,
+     "registry": "gone",
+     "n_deps": null,
+     "class": "version gone"
+    },
+    {
+     "package": "gobject-2_0-sys",
+     "version": "0.0.8",
+     "missing_in_s2": true,
+     "registry": "gone",
+     "n_deps": null,
+     "class": "version gone"
+    },
+    {
+     "package": "glib-2_0-sys",
+     "version": "0.1.2",
+     "missing_in_s2": true,
+     "registry": "gone",
+     "n_deps": null,
+     "class": "version gone"
+    },
+    {
+     "package": "gobject-2_0-sys",
+     "version": "0.0.4",
+     "missing_in_s2": true,
+     "registry": "gone",
+     "n_deps": null,
+     "class": "version gone"
+    },
+    {
+     "package": "cargo-ebuild",
+     "version": "0.1.1",
+     "missing_in_s2": true,
+     "registry": "gone",
+     "n_deps": null,
+     "class": "version gone"
+    }
+   ],
+   "by_class": {
+    "registry lists dependencies": 2,
+    "version gone": 18,
+    "registry lists none": 0,
+    "unknown": 0
+   }
+  },
+  "cpan": {
+   "candidates": 4186,
+   "sampled": 20,
+   "items": [
+    {
+     "package": "ZHOUYI-ZhanPu",
+     "version": "0.05",
+     "missing_in_s2": true,
+     "registry": "found",
+     "n_deps": 1,
+     "class": "registry lists dependencies"
+    },
+    {
+     "package": "Geo-OLC",
+     "version": "1",
+     "missing_in_s2": false,
+     "registry": "found",
+     "n_deps": 1,
+     "class": "registry lists dependencies"
+    },
+    {
+     "package": "Data-Object-Autobox",
+     "version": "0.14",
+     "missing_in_s2": true,
+     "registry": "found",
+     "n_deps": 2,
+     "class": "registry lists dependencies"
+    },
+    {
+     "package": "Log-Any-For-File-chdir",
+     "version": "0.001",
+     "missing_in_s2": true,
+     "registry": "found",
+     "n_deps": 5,
+     "class": "registry lists dependencies"
+    },
+    {
+     "package": "Ado",
+     "version": "0.12",
+     "missing_in_s2": true,
+     "registry": "found",
+     "n_deps": 3,
+     "class": "registry lists dependencies"
+    },
+    {
+     "package": "Pcore-Nginx",
+     "version": "v0.11.0",
+     "missing_in_s2": true,
+     "registry": "found",
+     "n_deps": 2,
+     "class": "registry lists dependencies"
+    },
+    {
+     "package": "App-sibs",
+     "version": "0.17",
+     "missing_in_s2": true,
+     "registry": "found",
+     "n_deps": 1,
+     "class": "registry lists dependencies"
+    },
+    {
+     "package": "Ado",
+     "version": "0.15",
+     "missing_in_s2": true,
+     "registry": "found",
+     "n_deps": 3,
+     "class": "registry lists dependencies"
+    },
+    {
+     "package": "WebService-Steam",
+     "version": "0.4",
+     "missing_in_s2": true,
+     "registry": "found",
+     "n_deps": 4,
+     "class": "registry lists dependencies"
+    },
+    {
+     "package": "Mojo-APNS",
+     "version": "0.06",
+     "missing_in_s2": true,
+     "registry": "found",
+     "n_deps": 2,
+     "class": "registry lists dependencies"
+    },
+    {
+     "package": "Bio-FASTASequence",
+     "version": "0.07",
+     "missing_in_s2": true,
+     "registry": "found",
+     "n_deps": 1,
+     "class": "registry lists dependencies"
+    },
+    {
+     "package": "Pcore-Nginx",
+     "version": "v0.1.1",
+     "missing_in_s2": true,
+     "registry": "found",
+     "n_deps": 1,
+     "class": "registry lists dependencies"
+    },
+    {
+     "package": "App-wordlist",
+     "version": "0.15",
+     "missing_in_s2": true,
+     "registry": "found",
+     "n_deps": 3,
+     "class": "registry lists dependencies"
+    },
+    {
+     "package": "Alien-Base",
+     "version": "0.005_06",
+     "missing_in_s2": true,
+     "registry": "found",
+     "n_deps": 14,
+     "class": "registry lists dependencies"
+    },
+    {
+     "package": "Nephia-Setup-Plugin-Normal",
+     "version": "0.02",
+     "missing_in_s2": true,
+     "registry": "found",
+     "n_deps": 5,
+     "class": "registry lists dependencies"
+    },
+    {
+     "package": "App-YTDL",
+     "version": "0.010",
+     "missing_in_s2": true,
+     "registry": "found",
+     "n_deps": 26,
+     "class": "registry lists dependencies"
+    },
+    {
+     "package": "Alien-Hunspell",
+     "version": "0.03_02",
+     "missing_in_s2": true,
+     "registry": "found",
+     "n_deps": 3,
+     "class": "registry lists dependencies"
+    },
+    {
+     "package": "DateTime-TimeZone",
+     "version": "2.08",
+     "missing_in_s2": false,
+     "registry": "found",
+     "n_deps": 17,
+     "class": "registry lists dependencies"
+    },
+    {
+     "package": "PDLDM-Rank",
+     "version": "2015.071402",
+     "missing_in_s2": false,
+     "registry": "found",
+     "n_deps": 1,
+     "class": "registry lists dependencies"
+    },
+    {
+     "package": "WebService-Shippo",
+     "version": "0.0.1",
+     "missing_in_s2": true,
+     "registry": "found",
+     "n_deps": 4,
+     "class": "registry lists dependencies"
+    }
+   ],
+   "by_class": {
+    "registry lists dependencies": 20,
+    "version gone": 0,
+    "registry lists none": 0,
+    "unknown": 0
+   }
+  },
+  "cran": {
+   "candidates": 4787,
+   "sampled": 20,
+   "items": [
+    {
+     "package": "NPCirc",
+     "version": "1.0.0",
+     "missing_in_s2": false,
+     "registry": "found",
+     "n_deps": 5,
+     "class": "registry lists dependencies"
+    },
+    {
+     "package": "hisemi",
+     "version": "1.0-319",
+     "missing_in_s2": true,
+     "registry": "found",
+     "n_deps": 4,
+     "class": "registry lists dependencies"
+    },
+    {
+     "package": "popgen",
+     "version": "1.0-2",
+     "missing_in_s2": true,
+     "registry": "found",
+     "n_deps": 1,
+     "class": "registry lists dependencies"
+    },
+    {
+     "package": "RefFreeEWAS",
+     "version": "2.0",
+     "missing_in_s2": true,
+     "registry": "found",
+     "n_deps": 2,
+     "class": "registry lists dependencies"
+    },
+    {
+     "package": "phylocurve",
+     "version": "1.1.0",
+     "missing_in_s2": true,
+     "registry": "found",
+     "n_deps": 8,
+     "class": "registry lists dependencies"
+    },
+    {
+     "package": "pvrank",
+     "version": "1.0",
+     "missing_in_s2": true,
+     "registry": "found",
+     "n_deps": 2,
+     "class": "registry lists dependencies"
+    },
+    {
+     "package": "plotGoogleMaps",
+     "version": "2.0",
+     "missing_in_s2": true,
+     "registry": "found",
+     "n_deps": 4,
+     "class": "registry lists dependencies"
+    },
+    {
+     "package": "Rtts",
+     "version": "0.3.2",
+     "missing_in_s2": true,
+     "registry": "found",
+     "n_deps": 1,
+     "class": "registry lists dependencies"
+    },
+    {
+     "package": "mwaved",
+     "version": "1.1.1",
+     "missing_in_s2": true,
+     "registry": "found",
+     "n_deps": 3,
+     "class": "registry lists dependencies"
+    },
+    {
+     "package": "tawny.types",
+     "version": "1.0.2",
+     "missing_in_s2": true,
+     "registry": "found",
+     "n_deps": 5,
+     "class": "registry lists dependencies"
+    },
+    {
+     "package": "ARAMIS",
+     "version": "1.0",
+     "missing_in_s2": true,
+     "registry": "found",
+     "n_deps": 4,
+     "class": "registry lists dependencies"
+    },
+    {
+     "package": "QNB",
+     "version": "1.0.2",
+     "missing_in_s2": true,
+     "registry": "found",
+     "n_deps": 1,
+     "class": "registry lists dependencies"
+    },
+    {
+     "package": "SocialMediaMineR",
+     "version": "0.2",
+     "missing_in_s2": true,
+     "registry": "found",
+     "n_deps": 4,
+     "class": "registry lists dependencies"
+    },
+    {
+     "package": "clustergas",
+     "version": "1.0",
+     "missing_in_s2": true,
+     "registry": "found",
+     "n_deps": 1,
+     "class": "registry lists dependencies"
+    },
+    {
+     "package": "growcurves",
+     "version": "0.2.4.0",
+     "missing_in_s2": true,
+     "registry": "found",
+     "n_deps": 4,
+     "class": "registry lists dependencies"
+    },
+    {
+     "package": "bisoreg",
+     "version": "1.1",
+     "missing_in_s2": true,
+     "registry": "found",
+     "n_deps": 4,
+     "class": "registry lists dependencies"
+    },
+    {
+     "package": "EasyMARK",
+     "version": "1.0",
+     "missing_in_s2": true,
+     "registry": "found",
+     "n_deps": 8,
+     "class": "registry lists dependencies"
+    },
+    {
+     "package": "rwirelesscom",
+     "version": "1.3",
+     "missing_in_s2": true,
+     "registry": "found",
+     "n_deps": 2,
+     "class": "registry lists dependencies"
+    },
+    {
+     "package": "cvxbiclustr",
+     "version": "0.0.1",
+     "missing_in_s2": true,
+     "registry": "found",
+     "n_deps": 2,
+     "class": "registry lists dependencies"
+    },
+    {
+     "package": "lucr",
+     "version": "0.1.1",
+     "missing_in_s2": true,
+     "registry": "found",
+     "n_deps": 2,
+     "class": "registry lists dependencies"
+    }
+   ],
+   "by_class": {
+    "registry lists dependencies": 20,
+    "version gone": 0,
+    "registry lists none": 0,
+    "unknown": 0
+   }
+  },
+  "npm": {
+   "candidates": 103728,
+   "sampled": 20,
+   "items": [
+    {
+     "package": "ojs",
+     "version": "0.3.1",
+     "missing_in_s2": true,
+     "registry": "gone",
+     "n_deps": null,
+     "class": "version gone"
+    },
+    {
+     "package": "grunt-ctrllr",
+     "version": "0.1.4",
+     "missing_in_s2": true,
+     "registry": "found",
+     "n_deps": 1,
+     "class": "registry lists dependencies"
+    },
+    {
+     "package": "fit-number",
+     "version": "4.0.5",
+     "missing_in_s2": true,
+     "registry": "found",
+     "n_deps": 7,
+     "class": "registry lists dependencies"
+    },
+    {
+     "package": "flight-api-currency",
+     "version": "0.0.6",
+     "missing_in_s2": true,
+     "registry": "gone",
+     "n_deps": null,
+     "class": "version gone"
+    },
+    {
+     "package": "taped",
+     "version": "1.0.5",
+     "missing_in_s2": true,
+     "registry": "gone",
+     "n_deps": null,
+     "class": "version gone"
+    },
+    {
+     "package": "ember-cli-full-screen",
+     "version": "0.0.7",
+     "missing_in_s2": true,
+     "registry": "gone",
+     "n_deps": null,
+     "class": "version gone"
+    },
+    {
+     "package": "polymer-paper-tooltip",
+     "version": "1.1.1",
+     "missing_in_s2": true,
+     "registry": "gone",
+     "n_deps": null,
+     "class": "version gone"
+    },
+    {
+     "package": "fly-cssnext",
+     "version": "0.0.2",
+     "missing_in_s2": true,
+     "registry": "gone",
+     "n_deps": null,
+     "class": "version gone"
+    },
+    {
+     "package": "rinder",
+     "version": "0.0.1",
+     "missing_in_s2": true,
+     "registry": "gone",
+     "n_deps": null,
+     "class": "version gone"
+    },
+    {
+     "package": "faka3o",
+     "version": "0.0.2",
+     "missing_in_s2": true,
+     "registry": "gone",
+     "n_deps": null,
+     "class": "version gone"
+    },
+    {
+     "package": "directio-global",
+     "version": "2.7.6",
+     "missing_in_s2": true,
+     "registry": "found",
+     "n_deps": 18,
+     "class": "registry lists dependencies"
+    },
+    {
+     "package": "inch-express-server",
+     "version": "1.0.2",
+     "missing_in_s2": true,
+     "registry": "gone",
+     "n_deps": null,
+     "class": "version gone"
+    },
+    {
+     "package": "wolkjsclient",
+     "version": "0.0.6",
+     "missing_in_s2": true,
+     "registry": "found",
+     "n_deps": 1,
+     "class": "registry lists dependencies"
+    },
+    {
+     "package": "generator-a3",
+     "version": "0.0.1",
+     "missing_in_s2": true,
+     "registry": "gone",
+     "n_deps": null,
+     "class": "version gone"
+    },
+    {
+     "package": "@emartech/content-components",
+     "version": "4.97.1",
+     "missing_in_s2": true,
+     "registry": "gone",
+     "n_deps": null,
+     "class": "version gone"
+    },
+    {
+     "package": "basehttp",
+     "version": "2.0.4",
+     "missing_in_s2": true,
+     "registry": "gone",
+     "n_deps": null,
+     "class": "version gone"
+    },
+    {
+     "package": "meanie-express-error-handling",
+     "version": "1.8.1",
+     "missing_in_s2": true,
+     "registry": "gone",
+     "n_deps": null,
+     "class": "version gone"
+    },
+    {
+     "package": "placement",
+     "version": "0.0.1",
+     "missing_in_s2": true,
+     "registry": "gone",
+     "n_deps": null,
+     "class": "version gone"
+    },
+    {
+     "package": "hypem",
+     "version": "1.0.3",
+     "missing_in_s2": true,
+     "registry": "gone",
+     "n_deps": null,
+     "class": "version gone"
+    },
+    {
+     "package": "hackaserve",
+     "version": "1.1.4",
+     "missing_in_s2": true,
+     "registry": "gone",
+     "n_deps": null,
+     "class": "version gone"
+    }
+   ],
+   "by_class": {
+    "registry lists dependencies": 4,
+    "version gone": 16,
+    "registry lists none": 0,
+    "unknown": 0
+   }
+  },
+  "nuget": {
+   "candidates": 549,
+   "sampled": 20,
+   "items": [
+    {
+     "package": "fileultimate",
+     "version": "5.0.3",
+     "missing_in_s2": true,
+     "registry": "gone",
+     "n_deps": null,
+     "class": "version gone"
+    },
+    {
+     "package": "abcd1234pack",
+     "version": "0.4.0",
+     "missing_in_s2": true,
+     "registry": "gone",
+     "n_deps": null,
+     "class": "version gone"
+    },
+    {
+     "package": "testaria.infrastructure.logging.nlog",
+     "version": "1.0.0",
+     "missing_in_s2": true,
+     "registry": "gone",
+     "n_deps": null,
+     "class": "version gone"
+    },
+    {
+     "package": "aspnet-core-tools",
+     "version": "1.0.0",
+     "missing_in_s2": true,
+     "registry": "gone",
+     "n_deps": null,
+     "class": "version gone"
+    },
+    {
+     "package": "easysettings",
+     "version": "0.1.0",
+     "missing_in_s2": true,
+     "registry": "gone",
+     "n_deps": null,
+     "class": "version gone"
+    },
+    {
+     "package": "omnixaml",
+     "version": "9999.0.454-nightly",
+     "missing_in_s2": true,
+     "registry": "gone",
+     "n_deps": null,
+     "class": "version gone"
+    },
+    {
+     "package": "emailspooler.win32service.entity",
+     "version": "1.2.26",
+     "missing_in_s2": false,
+     "registry": "found",
+     "n_deps": 2,
+     "class": "registry lists dependencies"
+    },
+    {
+     "package": "gfi.ch.common.client",
+     "version": "0.0.9",
+     "missing_in_s2": true,
+     "registry": "gone",
+     "n_deps": null,
+     "class": "version gone"
+    },
+    {
+     "package": "emailspooler.win32service.entity",
+     "version": "1.2.13",
+     "missing_in_s2": false,
+     "registry": "found",
+     "n_deps": 2,
+     "class": "registry lists dependencies"
+    },
+    {
+     "package": "gfi.ch.common.client",
+     "version": "0.0.8.4",
+     "missing_in_s2": true,
+     "registry": "gone",
+     "n_deps": null,
+     "class": "version gone"
+    },
+    {
+     "package": "emailspooler.win32service.entity",
+     "version": "1.1.43",
+     "missing_in_s2": false,
+     "registry": "found",
+     "n_deps": 2,
+     "class": "registry lists dependencies"
+    },
+    {
+     "package": "fileultimate",
+     "version": "5.0.5",
+     "missing_in_s2": true,
+     "registry": "gone",
+     "n_deps": null,
+     "class": "version gone"
+    },
+    {
+     "package": "gfi.ch.common.client",
+     "version": "0.0.7",
+     "missing_in_s2": true,
+     "registry": "gone",
+     "n_deps": null,
+     "class": "version gone"
+    },
+    {
+     "package": "testaria.infrastructure.logging.nlog",
+     "version": "1.1.0",
+     "missing_in_s2": true,
+     "registry": "gone",
+     "n_deps": null,
+     "class": "version gone"
+    },
+    {
+     "package": "imageultimate",
+     "version": "1.2.0",
+     "missing_in_s2": true,
+     "registry": "gone",
+     "n_deps": null,
+     "class": "version gone"
+    },
+    {
+     "package": "emailspooler.win32service.entity",
+     "version": "1.1.12",
+     "missing_in_s2": false,
+     "registry": "found",
+     "n_deps": 2,
+     "class": "registry lists dependencies"
+    },
+    {
+     "package": "fileultimate",
+     "version": "5.6.0",
+     "missing_in_s2": true,
+     "registry": "gone",
+     "n_deps": null,
+     "class": "version gone"
+    },
+    {
+     "package": "microsoft.xbox.cloudcompute_120_md.sdk",
+     "version": "1502.26004.0",
+     "missing_in_s2": true,
+     "registry": "gone",
+     "n_deps": null,
+     "class": "version gone"
+    },
+    {
+     "package": "emailspooler.win32service.entity",
+     "version": "1.2.8",
+     "missing_in_s2": false,
+     "registry": "found",
+     "n_deps": 2,
+     "class": "registry lists dependencies"
+    },
+    {
+     "package": "teldat.alarmingserver.client",
+     "version": "0.0.1-beta1",
+     "missing_in_s2": true,
+     "registry": "gone",
+     "n_deps": null,
+     "class": "version gone"
+    }
+   ],
+   "by_class": {
+    "registry lists dependencies": 5,
+    "version gone": 15,
+    "registry lists none": 0,
+    "unknown": 0
+   }
+  },
+  "packagist": {
+   "candidates": 97614,
+   "sampled": 20,
+   "items": [
+    {
+     "package": "sturple/social",
+     "version": "0.0.1",
+     "missing_in_s2": true,
+     "registry": "gone",
+     "n_deps": null,
+     "class": "version gone"
+    },
+    {
+     "package": "rosret/webloader",
+     "version": "2.1.0",
+     "missing_in_s2": true,
+     "registry": "gone",
+     "n_deps": null,
+     "class": "version gone"
+    },
+    {
+     "package": "aracaw/wiring",
+     "version": "v1.0.5",
+     "missing_in_s2": true,
+     "registry": "gone",
+     "n_deps": null,
+     "class": "version gone"
+    },
+    {
+     "package": "rah/hpw_admincss",
+     "version": "0.1.0",
+     "missing_in_s2": true,
+     "registry": "gone",
+     "n_deps": null,
+     "class": "version gone"
+    },
+    {
+     "package": "mpyw/co",
+     "version": "v1.3.0",
+     "missing_in_s2": true,
+     "registry": "gone",
+     "n_deps": null,
+     "class": "version gone"
+    },
+    {
+     "package": "predicate/predicate-common",
+     "version": "0.6",
+     "missing_in_s2": true,
+     "registry": "gone",
+     "n_deps": null,
+     "class": "version gone"
+    },
+    {
+     "package": "rdev/http",
+     "version": "v0.2.3",
+     "missing_in_s2": true,
+     "registry": "gone",
+     "n_deps": null,
+     "class": "version gone"
+    },
+    {
+     "package": "granula/granula",
+     "version": "v3.0.0",
+     "missing_in_s2": true,
+     "registry": "gone",
+     "n_deps": null,
+     "class": "version gone"
+    },
+    {
+     "package": "symotion/controller-autowire",
+     "version": "v0.0.5",
+     "missing_in_s2": true,
+     "registry": "gone",
+     "n_deps": null,
+     "class": "version gone"
+    },
+    {
+     "package": "coyl/sdk-framework",
+     "version": "0.5.x-dev",
+     "missing_in_s2": true,
+     "registry": "gone",
+     "n_deps": null,
+     "class": "version gone"
+    },
+    {
+     "package": "qcubed/plugin_datatables",
+     "version": "1.0.0",
+     "missing_in_s2": true,
+     "registry": "gone",
+     "n_deps": null,
+     "class": "version gone"
+    },
+    {
+     "package": "netcommons/m17n",
+     "version": "0.0.3",
+     "missing_in_s2": true,
+     "registry": "gone",
+     "n_deps": null,
+     "class": "version gone"
+    },
+    {
+     "package": "rjacksonm1/laravel-framework-for-54",
+     "version": "4.0.x-dev",
+     "missing_in_s2": true,
+     "registry": "gone",
+     "n_deps": null,
+     "class": "version gone"
+    },
+    {
+     "package": "larabook/laravelgateways",
+     "version": "1.0.3",
+     "missing_in_s2": true,
+     "registry": "gone",
+     "n_deps": null,
+     "class": "version gone"
+    },
+    {
+     "package": "perf/typing",
+     "version": "1.0.1",
+     "missing_in_s2": true,
+     "registry": "gone",
+     "n_deps": null,
+     "class": "version gone"
+    },
+    {
+     "package": "neos/content-repository",
+     "version": "2.2.x-dev",
+     "missing_in_s2": true,
+     "registry": "gone",
+     "n_deps": null,
+     "class": "version gone"
+    },
+    {
+     "package": "agoat/contao4-standard",
+     "version": "4.2.5",
+     "missing_in_s2": true,
+     "registry": "gone",
+     "n_deps": null,
+     "class": "version gone"
+    },
+    {
+     "package": "bacbos/bacbox",
+     "version": "0.2.6",
+     "missing_in_s2": true,
+     "registry": "gone",
+     "n_deps": null,
+     "class": "version gone"
+    },
+    {
+     "package": "easywechat/qrcode",
+     "version": "3.0.7",
+     "missing_in_s2": true,
+     "registry": "gone",
+     "n_deps": null,
+     "class": "version gone"
+    },
+    {
+     "package": "exadium/silverstripe-invisible-spam-protection",
+     "version": "2.4.x-dev",
+     "missing_in_s2": true,
+     "registry": "gone",
+     "n_deps": null,
+     "class": "version gone"
+    }
+   ],
+   "by_class": {
+    "registry lists dependencies": 0,
+    "version gone": 20,
+    "registry lists none": 0,
+    "unknown": 0
+   }
+  },
+  "rubygems": {
+   "candidates": 19442,
+   "sampled": 20,
+   "items": [
+    {
+     "package": "messagebird-texter",
+     "version": "0.0.1",
+     "missing_in_s2": true,
+     "registry": "gone",
+     "n_deps": null,
+     "class": "version gone"
+    },
+    {
+     "package": "twinfield-ruby",
+     "version": "0.0.7.5",
+     "missing_in_s2": true,
+     "registry": "gone",
+     "n_deps": null,
+     "class": "version gone"
+    },
+    {
+     "package": "parallel588-klaviyo",
+     "version": "0.4.0",
+     "missing_in_s2": true,
+     "registry": "gone",
+     "n_deps": null,
+     "class": "version gone"
+    },
+    {
+     "package": "sinatra_oauth_api_github",
+     "version": "1.2.3",
+     "missing_in_s2": true,
+     "registry": "gone",
+     "n_deps": null,
+     "class": "version gone"
+    },
+    {
+     "package": "lalala-assets",
+     "version": "4.0.0.dev.152",
+     "missing_in_s2": true,
+     "registry": "found",
+     "n_deps": 9,
+     "class": "registry lists dependencies"
+    },
+    {
+     "package": "sahqb",
+     "version": "0.0.1",
+     "missing_in_s2": true,
+     "registry": "gone",
+     "n_deps": null,
+     "class": "version gone"
+    },
+    {
+     "package": "globase",
+     "version": "0.0.0.pre1",
+     "missing_in_s2": true,
+     "registry": "gone",
+     "n_deps": null,
+     "class": "version gone"
+    },
+    {
+     "package": "cookbooks",
+     "version": "0.0.476",
+     "missing_in_s2": true,
+     "registry": "gone",
+     "n_deps": null,
+     "class": "version gone"
+    },
+    {
+     "package": "sensu_generator",
+     "version": "0.0.21",
+     "missing_in_s2": true,
+     "registry": "gone",
+     "n_deps": null,
+     "class": "version gone"
+    },
+    {
+     "package": "studium",
+     "version": "0.0.167",
+     "missing_in_s2": true,
+     "registry": "gone",
+     "n_deps": null,
+     "class": "version gone"
+    },
+    {
+     "package": "wetter",
+     "version": "0.0.2",
+     "missing_in_s2": true,
+     "registry": "gone",
+     "n_deps": null,
+     "class": "version gone"
+    },
+    {
+     "package": "mushin_ssd_ext",
+     "version": "0.1.0",
+     "missing_in_s2": true,
+     "registry": "gone",
+     "n_deps": null,
+     "class": "version gone"
+    },
+    {
+     "package": "environment_information",
+     "version": "1.0.99",
+     "missing_in_s2": true,
+     "registry": "gone",
+     "n_deps": null,
+     "class": "version gone"
+    },
+    {
+     "package": "ask_awesomely",
+     "version": "0.1.1",
+     "missing_in_s2": true,
+     "registry": "gone",
+     "n_deps": null,
+     "class": "version gone"
+    },
+    {
+     "package": "do-ui-rails",
+     "version": "0.1.1",
+     "missing_in_s2": true,
+     "registry": "gone",
+     "n_deps": null,
+     "class": "version gone"
+    },
+    {
+     "package": "heroku",
+     "version": "2.28.13",
+     "missing_in_s2": true,
+     "registry": "gone",
+     "n_deps": null,
+     "class": "version gone"
+    },
+    {
+     "package": "rspec-simplecov",
+     "version": "0.0.1",
+     "missing_in_s2": true,
+     "registry": "gone",
+     "n_deps": null,
+     "class": "version gone"
+    },
+    {
+     "package": "ease_engine",
+     "version": "0.0.10",
+     "missing_in_s2": true,
+     "registry": "gone",
+     "n_deps": null,
+     "class": "version gone"
+    },
+    {
+     "package": "stat_file",
+     "version": "1.0.3",
+     "missing_in_s2": true,
+     "registry": "gone",
+     "n_deps": null,
+     "class": "version gone"
+    },
+    {
+     "package": "sicuro",
+     "version": "0.0.6",
+     "missing_in_s2": true,
+     "registry": "gone",
+     "n_deps": null,
+     "class": "version gone"
+    }
+   ],
+   "by_class": {
+    "registry lists dependencies": 1,
+    "version gone": 19,
+    "registry lists none": 0,
+    "unknown": 0
+   }
+  }
+ },
+ "unassessable": {
+  "cargo": [],
+  "cpan": [],
+  "cran": [],
+  "npm": [],
+  "nuget": [],
+  "packagist": [],
+  "rubygems": []
+ }
+}

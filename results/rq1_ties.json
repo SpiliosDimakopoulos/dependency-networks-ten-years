@@ -1,0 +1,37 @@
+{
+ "cargo": {
+  "tied_latest": 1,
+  "packages": 8726,
+  "share": 0.00011460004584001834
+ },
+ "cpan": {
+  "tied_latest": 2,
+  "packages": 34105,
+  "share": 5.864242779651077e-05
+ },
+ "cran": {
+  "tied_latest": 0,
+  "packages": 11727,
+  "share": 0.0
+ },
+ "npm": {
+  "tied_latest": 437,
+  "packages": 462468,
+  "share": 0.0009449302438222753
+ },
+ "nuget": {
+  "tied_latest": 6,
+  "packages": 84329,
+  "share": 7.114990098305446e-05
+ },
+ "packagist": {
+  "tied_latest": 3709,
+  "packages": 97150,
+  "share": 0.038178075141533714
+ },
+ "rubygems": {
+  "tied_latest": 3643,
+  "packages": 132117,
+  "share": 0.027574044218382193
+ }
+}

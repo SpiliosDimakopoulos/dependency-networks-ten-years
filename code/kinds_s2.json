@@ -1,0 +1,1 @@
+{"npm": ["runtime"], "rubygems": ["runtime"], "cran": ["imports", "depends"], "packagist": ["runtime"], "cpan": ["runtime"], "nuget": ["runtime"], "cargo": ["normal", "runtime"]}

@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+data/
+out/
+run_out/
+pilot_out/
+pull/
