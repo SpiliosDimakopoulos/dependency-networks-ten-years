@@ -1,4 +1,4 @@
-"""Paper 18 figures from analyze.py outputs and results.json (no number is computed here that the text reports).
+"""Figures from analyze.py outputs and results.json (no number is computed here that the text reports).
 
 usage: python figures.py <out dir> <results.json> <figure dir>
 """
@@ -15,7 +15,7 @@ os.makedirs(FIG, exist_ok=True)
 E = ["cargo", "cpan", "cran", "npm", "nuget", "packagist", "rubygems"]
 NAME = {"cargo": "Cargo", "cpan": "CPAN", "cran": "CRAN", "npm": "npm", "nuget": "NuGet", "packagist": "Packagist",
         "rubygems": "RubyGems"}
-# categorical palette validated with the dataviz validator (light mode, CVD adjacent dE >= 9.1); line styles and direct labels
+# palette checked for colour-blind separation in light mode (adjacent dE >= 9.1); line styles and direct labels
 # carry identity as well, so the figures survive grey-scale printing
 COL = dict(zip(E, ["#2a78d6", "#eb6834", "#1baf7a", "#eda100", "#e87ba4", "#008300", "#6250d6"]))
 LS = dict(zip(E, ["-", "--", "-.", ":", "-", "--", "-."]))
@@ -106,7 +106,7 @@ plt.close(fig)
 # Figure 3: verdict matrix (ecosystem x finding), RQ3
 FINDINGS = ["F1", "F2", "F3", "F4", "F5", "F6", "F7", "F8", "F9", "F10", "F11", "F12", "F13", "F14"]
 CODE = {"persists": 0, "partly": 1, "does not persist": 2, "indeterminate": 3, "unassessable": 4}
-# sequential-free categorical with symbols: identity is carried by the glyph, colour only reinforces it
+# glyph carries identity, colour only reinforces it
 VC = {0: "#2a78d6", 1: "#86b6ef", 2: "#eb6834", 3: "#d9d8d2", 4: "#f2f1ec"}
 GLYPH = {0: "P", 1: "p", 2: "N", 3: "?", 4: "-"}
 

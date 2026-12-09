@@ -1,5 +1,5 @@
 #!/bin/bash
-# Paper 18 pilot on a burst server: tools, extraction of the three sources, counts only.
+# Pilot: install tools, extract the three sources, counts only.
 set -euo pipefail
 export DEBIAN_FRONTEND=noninteractive P18_DATA=/data
 mkdir -p /data pilot_out

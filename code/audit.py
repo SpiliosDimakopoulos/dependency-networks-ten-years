@@ -1,4 +1,4 @@
-"""Paper 18 coverage audit (PLAN.md): release/dependency-metadata coverage of S0 in S1/S2 by release year, S2 metadata
+"""Coverage audit (PLAN.md): release/dependency-metadata coverage of S0 in S1/S2 by release year, S2 metadata
 coverage by year, the unassessable rule, and a stratified hand-check of disagreements against live registry APIs.
 
 usage: python audit.py            (reads $P18_DATA/pq, writes audit.json)
@@ -53,7 +53,7 @@ for e in E:
     A["unassessable"][e] = [x["year"] for x in yrs if x["n"] and (x["with_deps"] / x["n"] < med / 2 or x["dated"] / x["n"] < 0.9)]
 
 
-# ---------------------------------------------------------------- hand-check against live registries
+# hand-check against the live registries
 def get(url, gz=False):
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/json"})
     try:

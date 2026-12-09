@@ -1,6 +1,6 @@
 #!/bin/bash
-# Paper 18 full analysis on a burst server (after run_pilot.sh has written /data/pq). One command reproduces everything:
-#   bash run_analysis.sh            -> out/<config>/<eco>.json, audit.json, results/results.json, logs in run_out/
+# Full analysis, run after run_pilot.sh has written /data/pq:
+#   bash run_analysis.sh  ->  out/<config>/<eco>.json, audit.json, results/results.json, logs in run_out/
 set -euo pipefail
 export P18_DATA=${P18_DATA:-/data} P18_OUT=out
 mkdir -p run_out out
