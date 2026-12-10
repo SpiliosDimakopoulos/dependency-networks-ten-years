@@ -1,0 +1,17 @@
+{
+ "eco": "cpan",
+ "source": "s2",
+ "cutoff": "2025-06-30 23:59:59",
+ "load_cutoff": "2025-07-30 23:59:59",
+ "npm_prefix_filter": true,
+ "packages": 41008,
+ "candidates": 59,
+ "mdp": 1,
+ "by_group": 0,
+ "by_singleton": 1,
+ "families": 1,
+ "months_without_threshold": 51,
+ "family_sizes": {
+  "task": 1
+ }
+}

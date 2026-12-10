@@ -1,0 +1,1 @@
+{"url": "https://api.deps.dev/v3/systems/NPM/packages/nextjs-mui-mongoose-spica/versions/1.2.3:dependencies", "name": "nextjs-mui-mongoose-spica", "version": "1.2.3", "attempts": [{"query_utc": "2026-12-10T13:07:17Z", "http": 404, "body": "dependencies not found"}]}

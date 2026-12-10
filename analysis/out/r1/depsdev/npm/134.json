@@ -1,0 +1,1 @@
+{"url": "https://api.deps.dev/v3/systems/NPM/packages/nymph-harmony-xml423/versions/1.0.0:dependencies", "name": "nymph-harmony-xml423", "version": "1.0.0", "attempts": [{"query_utc": "2026-12-10T13:07:20Z", "http": 404, "body": "dependencies not found"}]}

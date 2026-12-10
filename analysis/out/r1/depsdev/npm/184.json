@@ -1,0 +1,1 @@
+{"url": "https://api.deps.dev/v3/systems/NPM/packages/udin-telurtahu60-sluey/versions/3.3.3:dependencies", "name": "udin-telurtahu60-sluey", "version": "3.3.3", "attempts": [{"query_utc": "2026-12-10T13:07:35Z", "http": 404, "body": "dependencies not found"}]}

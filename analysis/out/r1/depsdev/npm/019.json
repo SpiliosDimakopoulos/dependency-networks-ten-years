@@ -1,0 +1,1 @@
+{"url": "https://api.deps.dev/v3/systems/NPM/packages/%40gxmari007%2Fvite-plugin-eslint/versions/1.0.4:dependencies", "name": "@gxmari007/vite-plugin-eslint", "version": "1.0.4", "attempts": [{"query_utc": "2026-12-10T13:06:45Z", "http": 404, "body": "dependencies not found"}]}

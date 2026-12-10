@@ -1,0 +1,1 @@
+{"url": "https://api.deps.dev/v3/systems/NPM/packages/omni_core_model_and_state_management_api/versions/1.8.1:dependencies", "name": "omni_core_model_and_state_management_api", "version": "1.8.1", "attempts": [{"query_utc": "2026-12-10T13:07:20Z", "http": 404, "body": "dependencies not found"}]}

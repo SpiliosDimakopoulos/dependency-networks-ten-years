@@ -1,0 +1,1 @@
+{"url": "https://api.deps.dev/v3/systems/NPM/packages/%40arcgis%2Flit/versions/4.31.0-next.82:dependencies", "name": "@arcgis/lit", "version": "4.31.0-next.82", "attempts": [{"query_utc": "2026-12-10T13:06:40Z", "http": 404, "body": "dependencies not found"}]}

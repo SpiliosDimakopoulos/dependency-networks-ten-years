@@ -1,0 +1,1 @@
+{"url": "https://api.deps.dev/v3/systems/NPM/packages/compass-youth-giving/versions/1.0.0:dependencies", "name": "compass-youth-giving", "version": "1.0.0", "attempts": [{"query_utc": "2026-12-10T13:07:01Z", "http": 404, "body": "dependencies not found"}]}

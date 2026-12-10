@@ -1,0 +1,1 @@
+{"url": "https://api.deps.dev/v3/systems/NPM/packages/next-lib2/versions/1.6.0:dependencies", "name": "next-lib2", "version": "1.6.0", "attempts": [{"query_utc": "2026-12-10T13:07:17Z", "http": 404, "body": "dependencies not found"}]}

@@ -1,0 +1,33 @@
+90fc96c5dc6b98cc60101e0b5f829e57c6e3ed5f30cbdcceaa23216304498981  /data/s0.zip
+Docker version 29.1.3, build 29.1.3-0ubuntu3~24.04.2
+package dir: /data/orignb_work/ecos-emse-replicable
+data
+figures
+graphs
+helpers.py
+notebooks
+README
+requirements.txt
+docker.io/library/python:3.5
+python@sha256:42a37d6b8c00b186bdfb2b620fa8023eb775b3eb3a768fd3c2e421964eee9665
+debconf: delaying package configuration, since apt-utils is not installed
+igraph C core 0.7.1
+DEPRECATION: Python 3.5 reached the end of its life on September 13th, 2020. Please upgrade your Python as Python 3.5 is no longer maintained. pip 21.0 will drop support for Python 3.5 in January 2021. pip 21.0 will remove support for this functionality.
+WARNING: You are using pip version 20.2.3; however, version 20.3.4 is available.
+You should consider upgrading via the '/usr/local/bin/python -m pip install --upgrade pip' command.
+DEPRECATION: Python 3.5 reached the end of its life on September 13th, 2020. Please upgrade your Python as Python 3.5 is no longer maintained. pip 21.0 will drop support for Python 3.5 in January 2021. pip 21.0 will remove support for this functionality.
+WARNING: You are using pip version 20.2.3; however, version 20.3.4 is available.
+You should consider upgrading via the '/usr/local/bin/python -m pip install --upgrade pip' command.
+DEPRECATION: Python 3.5 reached the end of its life on September 13th, 2020. Please upgrade your Python as Python 3.5 is no longer maintained. pip 21.0 will drop support for Python 3.5 in January 2021. pip 21.0 will remove support for this functionality.
+environment built 13:58:44
+== Graphs metrics 13:58:44, 28800s left
+[NbConvertApp] Converting notebook Graphs metrics.ipynb to notebook
+[NbConvertApp] Executing notebook with kernel: python3
+[NbConvertApp] Writing 590972 bytes to /out/Graphs metrics.executed.ipynb
+Graphs metrics rc=0
+== Ecosystem activity 14:45:31, 25993s left
+[NbConvertApp] Converting notebook Ecosystem activity.ipynb to notebook
+[NbConvertApp] Executing notebook with kernel: python3
+[NbConvertApp] Writing 421816 bytes to /out/Ecosystem activity.executed.ipynb
+Ecosystem activity rc=0
+docker rc=0

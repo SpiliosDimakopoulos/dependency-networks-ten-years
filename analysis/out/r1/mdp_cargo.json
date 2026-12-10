@@ -1,0 +1,15 @@
+{
+ "eco": "cargo",
+ "source": "s2",
+ "cutoff": "2025-06-30 23:59:59",
+ "load_cutoff": "2025-07-30 23:59:59",
+ "npm_prefix_filter": true,
+ "packages": 195450,
+ "candidates": 277,
+ "mdp": 0,
+ "by_group": 0,
+ "by_singleton": 0,
+ "families": 0,
+ "months_without_threshold": 3,
+ "family_sizes": {}
+}
