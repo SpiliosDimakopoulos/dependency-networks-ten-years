@@ -8,7 +8,7 @@
   "license": "MIT",
   "keywords": ["software ecosystems", "package dependency networks", "replication", "data quality", "mining software repositories"],
   "related_identifiers": [
-    {"identifier": "10.1007/s10664-017-9589-y", "relation": "isSupplementTo", "scheme": "doi"},
+    {"identifier": "10.1007/s10664-017-9589-y", "relation": "references", "scheme": "doi"},
     {"identifier": "10.5281/zenodo.1109685", "relation": "requires", "scheme": "doi"},
     {"identifier": "10.5281/zenodo.3626071", "relation": "requires", "scheme": "doi"}
   ]
