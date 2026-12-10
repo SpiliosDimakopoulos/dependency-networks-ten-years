@@ -57,8 +57,9 @@ class Source:
         pq = self.pq
         if self.name == "s0":
             s = f"SELECT package, version, {TS.format(c='time')} t FROM '{pq}/s0_releases.parquet' WHERE eco='{eco}'"
-        elif self.name == "s1":
-            s = f"SELECT package, version, {TS.format(c='published')} t FROM '{pq}/s1_releases.parquet' WHERE eco='{eco}'"
+        elif self.name in ("s1", "rg"):  # rg (Amendment R2.C1: registry rebuild) has the S1 layout: rg_releases/rg_deps.parquet
+            s = (f"SELECT package, version, {TS.format(c='published')} t FROM '{pq}/{self.name}_releases.parquet' "
+                 f"WHERE eco='{eco}'")
         else:
             s = (f"SELECT p.name AS package, v.number AS version, {TS.format(c='v.published_at')} t, v.id vid, "
                  f"v.status vstatus, p.status pstatus FROM '{pq}/s2_versions.parquet' v "
@@ -78,8 +79,8 @@ class Source:
         pq, k = self.pq, ", ".join(f"'{x}'" for x in self.kinds[eco])
         if self.name == "s0":
             return f"SELECT package, version, dependency FROM '{pq}/s0_deps.parquet' WHERE eco='{eco}'"
-        if self.name == "s1":
-            return (f"SELECT package, version, dependency FROM '{pq}/s1_deps.parquet' "
+        if self.name in ("s1", "rg"):
+            return (f"SELECT package, version, dependency FROM '{pq}/{self.name}_deps.parquet' "
                     f"WHERE eco='{eco}' AND kind IN ({k})")
         dn = "lower(d.package_name)" if eco == "nuget" else "d.package_name"  # see restrict_s0 note (NuGet case)
         return (f"SELECT p.name AS package, v.number AS version, {dn} AS dependency FROM '{pq}/s2_deps.parquet' d "

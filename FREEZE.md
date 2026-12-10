@@ -41,3 +41,11 @@ Unlike the earlier tags, the tag `plan-R2-2026-12-10` is pushed to this public r
 (save code now); the archive's visit date is the independent date of the R2 plan.
 
 The R1 and earlier dates above come from the author's own repository, not from an independent registry.
+
+The R2 analysis code was frozen and tagged `code-R2-2026-12-11` in the paper repository before the R2 run (code frozen
+before the R2 run; after three rounds of second-model code review, all unit, fixture and frozen byte tests passing):
+
+- commit b5b5be4aa631c20e9c00e33556141812435775ad
+- committed 2026-12-11T00:28:59+02:00
+- `analysis/code` in this repository at tag `code-R2-2026-12-11` is that tree (`git archive code-R2-2026-12-11 analysis/code`)
+- the tag is pushed here and archived at Software Heritage (save code now) together with `plan-R2-2026-12-10`

@@ -12,6 +12,7 @@ import pandas as pd
 import igraph
 import p18lib as L
 import r1x
+import r2x
 
 D = os.environ.get("P18_DATA", "/data")
 PQ = f"{D}/pq"
@@ -54,11 +55,23 @@ CONFIGS.update({
     "s1l":   ("s1", lambda e: S1_DAY, ("2017-01-01", "2020-01-01"), "step", [2017, 2018, 2019], None),     # R1.C overlap
     "s2l":   ("s2", lambda e: S1_DAY, ("2017-01-01", "2020-01-01"), "step", [2017, 2018, 2019], None),
 })
+# Amendment R2 (PLAN.md, Amendment R2; keys of the "r2" block: see r2x.py).  Both are full runs like s2xo (key "r2" in the output).
+#   s2xro: s2xo without the packages whose S2 package status is removed or unpublished (R2.0, sensitivity to taken-down packages)
+#   rgx:   registry rebuild (source rg: out parquet rg_releases/rg_deps, same layout as S1) for cargo and cran, cutoff c_e,
+#          months 2012-01 to the R1.C post snapshot, same rules as s2xo (R2.C3)
+CONFIGS.update({
+    "s2xro": _X,
+    "rgx":   ("rg", lambda e: r1_cutoff(e), ("2012-01-01", lambda e: post_snapshot(e)), "step", list(range(2016, 2025)), None),
+})
+R2FULL = {"s2xro", "rgx"}                                     # full runs with an "r2" block in the main output
+R2OLD = {"s0", "s1l", "s2l", "s2x", "s2xo"}                   # existing configurations: P18_R2=1 -> only the key "r2" is added
+R2HASH = {"s2x", "s2xo", "s2xro"}                             # snapshot hashes (R2.G rebuild test)
 R1X = {"s2xe", "s2xu", "s2xus", "s2xo"}                       # configurations with R1 extras (stored under "r1")
 SURV17 = {"s2x", "s2xb", "s2xe", "s2xu", "s2xus", "s2xs", "s2xo", "s2xd"}
 _MDP = "package IN (SELECT package FROM read_csv('{o}/r1/mdp_{e}.csv', header=true, all_varchar=true))"
 EXCLUDE = {"s2xa": "pstatus IS NOT NULL", "s2xs": "pstatus IS NOT NULL", "s2xu": _MDP,
            "s2xus": "(" + _MDP + ") OR pstatus IS NOT NULL",
+           "s2xro": "lower(coalesce(CAST(pstatus AS VARCHAR), '')) IN ('removed', 'unpublished')",
            "s2xb": "package IN (SELECT package FROM read_csv('out/diag/burst_{e}.csv', header=true, all_varchar=true))"}
 
 
@@ -69,6 +82,16 @@ def r1_cutoff(eco):
         return json.load(open(p))["cutoff"][eco]
     log("WARNING no", p, "- R1 cutoff = frozen cutoff")
     return EXT_END
+
+def post_snapshot(eco):
+    """R1.C post snapshot (R2.0): month start after c_e, at most 2025-06-01."""
+    return min(pd.Timestamp(str(r1_cutoff(eco))[:10]) + pd.offsets.MonthBegin(1), pd.Timestamp("2025-06-01")).strftime("%Y-%m-%d")
+
+
+def load_r2(out_dir, config, eco):
+    """The r2 block of (config, eco): key "r2" of the main output."""
+    return json.load(open(f"{out_dir}/{config}/{eco}.json")).get("r2")
+
 
 if os.environ.get("P18_FAKE"):  # code-path test only: run every configuration on S0 data
     CONFIGS = {k: ("s0",) + v[1:] for k, v in CONFIGS.items()}
@@ -176,13 +199,15 @@ def survival(c, since=None):
     return out
 
 
-def graph_month(g, ecount, with_tr, snapshot_detail):
+def graph_month(g, ecount, with_tr, snapshot_detail, keep=None):
     G = {"vcount": g.vcount(), "ecount": ecount}
     if g.vcount() == 0:
         return G
     n_in, n_out = L.degrees(g)
     deg_in, deg_out = np.asarray(g.indegree()), np.asarray(g.outdegree())
     V = g.vcount()
+    if keep is not None:  # R2: hand the arrays to r2x (no effect on the returned frozen fields)
+        keep["n_in"], keep["n_out"] = n_in, n_out
     G["connected"] = float(((deg_in + deg_out) > 0).sum() / V)
     G["required"] = float((deg_in > 0).sum() / V)
     G["dependent"] = float((deg_out > 0).sum() / V)
@@ -195,6 +220,8 @@ def graph_month(g, ecount, with_tr, snapshot_detail):
     G["x_index_in"] = int(L.x_index(n_in))
     if with_tr:
         tr_in, tr_out = L.transitive(g, n_in, n_out)
+        if keep is not None:
+            keep["tr_out"] = tr_out
         G["tr_ratio"] = float(tr_out[tr_out > 0].sum() / ecount) if ecount else None
         G["tr_out_median"] = float(np.median(tr_out[n_out > 0])) if (n_out > 0).any() else None
         G["impact5"] = int((tr_in >= V * 5 / 100).sum())
@@ -205,6 +232,8 @@ def graph_month(g, ecount, with_tr, snapshot_detail):
                              "tr_in": describe(tr_in[req])}
             top = np.flatnonzero((n_in == 0) & (n_out > 0))
             ecc = np.asarray(g.eccentricity(vertices=top.tolist(), mode="out")) if len(top) else np.array([])
+            if keep is not None:
+                keep["ecc"] = ecc
             cats = pd.cut(ecc, bins=[1, 2, 3, 4, 5, 6, np.inf], labels=["1", "2", "3", "4", "5", "6+"], right=False,
                           include_lowest=True)
             G["toplevel_depth_share"] = {k: float(v) for k, v in
@@ -235,22 +264,30 @@ _S = None
 
 
 _R1 = False
+_R2 = None            # None | "full" (s2xro, rgx) | "only" (P18_R2=1 on an existing configuration)
+_R2_HASH = set()      # month indexes whose snapshot hash is stored
+_R2_FRAME = None      # month index of the resolver sample frame (s2xo, post snapshot), else None
 
 
 def _work(job):
     m, with_tr, detail = job
     t = time.time()
     g, ec = _S.graph(m)
-    r = graph_month(g, ec, with_tr, detail)
+    keep = {} if _R2 == "full" else None
+    r = None if _R2 == "only" else graph_month(g, ec, with_tr, detail, keep)
     x = r1x.graph_extra(g, with_tr, detail) if _R1 else None
+    x2 = (r2x.graph_measures(g, with_tr, detail, m in _R2_HASH, m == _R2_FRAME, keep) if _R2 else None)
     if with_tr:
         log("month", m, "V", g.vcount(), "E", ec, "tr", round(time.time() - t), "s")
-    return m, (r, x)
+    return m, (r, x, x2)
 
 
 def run(config, eco):
     src, cut, (m0, m1), trule, years, restrict = CONFIGS[config]
     cutoff = cut(eco) if callable(cut) else cut
+    if callable(m1):
+        m1 = m1(eco)
+    r2mode = "full" if config in R2FULL else ("only" if (os.environ.get("P18_R2") == "1" and config in R2OLD) else None)
     kinds = json.load(open("kinds_s2.json")) if src == "s2" else None
     ex = EXCLUDE.get(config)
     if ex and src == "s2":
@@ -264,13 +301,15 @@ def run(config, eco):
     else:
         ex = ex.format(e=eco)
     s = L.Source(src, PQ, kinds=kinds, cutoff=cutoff, exclude_sql=ex, tie_desc=(config == "s0lo"),
-                 no_optional=(config == "s2xo" and src == "s2"))
+                 no_optional=(config in ("s2xo", "s2xro") and src == "s2"))
     if restrict == "s0":
         s.restrict_s0 = True
     c = s.load(eco)
     out = {"config": config, "source": src, "eco": eco, "cutoff": cutoff, "kinds": s.kinds[eco]}
     t0 = time.time()
-    if years is not None and config not in ("s1m", "s2m"):
+    if r2mode == "only":
+        pass  # R2-only run: the frozen/R1 parts of the output are stored already and are not recomputed
+    elif years is not None and config not in ("s1m", "s2m"):
         out["activity"] = activity(c, years, m0 if config != "s2s" else "2012-01-01", m1)
         if config in SURV17:
             out["activity"]["survival_since_2017"] = survival(c, since="2017-01-01")
@@ -278,14 +317,51 @@ def run(config, eco):
     dates = L.month_starts(m0, m1)
     S = L.Snapshots(c, dates)
     trm, det = tr_months(trule, dates), detail_months(dates)
-    if config in R1X:  # R1.C: the post snapshot (month start after c_e, at most the last month) gets every measure
+    global _R2, _R2_HASH, _R2_FRAME
+    _R2, _R2_HASH, _R2_FRAME = r2mode, set(), None
+    if r2mode:
+        os.makedirs(f"{OUT}/{config}", exist_ok=True)
+        ce = r1_cutoff(eco)
+        ps = min(pd.Timestamp(str(ce)[:10]) + pd.offsets.MonthBegin(1), dates[-1])
+        pre = pd.Timestamp("2017-01-01")
+        snap = {m for m, d in enumerate(dates) if d in (pre, ps, dates[-1])}
+        if r2mode == "only":  # transitive work and depth only at the snapshot months; every month still gets the cheap ones
+            trm = det = snap
+        else:
+            trm |= {m for m, d in enumerate(dates) if d == ps}
+            det |= {m for m, d in enumerate(dates) if d == ps}
+        if config in R2HASH:
+            r2x.prepare_names(c)
+            _R2_HASH = set(range(0, len(dates), 12)) | snap
+        R2 = {"version": 1, "config": config, "eco": eco, "source": src, "cutoff": cutoff, "c_e": ce,
+              "snapshots": {"pre": "2017-01" if pre in dates else None, "post": ps.strftime("%Y-%m")},
+              }
+        ya = r2x.activity_extra(c, years or [])
+        R2["share_above_80_updates"] = {y: v["share_above_80_updates"] for y, v in ya.items()}
+        R2["updates_by_age_lt12"] = {y: v["updates_lt12_share"] for y, v in ya.items()}
+        R2["updates_by_age_lt3"] = {y: v["updates_lt3_share"] for y, v in ya.items()}  # F15n
+        R2["updates_by_age_gt2y"] = {y: v["updates_gt2y_share"] for y, v in ya.items()}  # F15o
+        R2["years"] = {y: {"n_active": v["n_active"], "n_updates": v["n_updates"]} for y, v in ya.items()}
+        if config == "s2xo" and eco in r2x.FRAME_ECOS and r2mode == "only":
+            _R2_FRAME = int([m for m, d in enumerate(dates) if d == ps][0])
+            day = dates[_R2_FRAME].strftime("%Y-%m-%d")
+            R2_LATEST = f"{OUT}/{config}/{eco}.latest.tmp.parquet"
+            r2x.dump_latest(c, day, R2_LATEST)
+        if r2mode == "full" or config in ("s0", "s2xo"):  # F14/F16 intervals (s0: the pre window only, R2.A6 S0 column)
+            w = {"pre": ("2012-01-01", "2017-01-01", "2017-01-01", False),
+                 "post": ("2017-01-01", ce, ce, True)}
+            if config == "s0":
+                w = {"pre": w["pre"]}
+            R2["f14"] = r2x.intervals_file(c, S, w, f"{OUT}/{config}/{eco}")
+            R2["intervals_file"] = f"{eco}.intervals.parquet"
+    if config in R1X and r2mode != "only":  # R1.C: the post snapshot (month start after c_e, at most the last month) gets every measure
         ps = min(pd.Timestamp(str(r1_cutoff(eco))[:10]) + pd.offsets.MonthBegin(1), dates[-1])
         trm |= {m for m, d in enumerate(dates) if d == ps}
         det |= {m for m, d in enumerate(dates) if d == ps}
     out["months"] = {}
     global _S, _R1
     _S = S
-    _R1 = config in R1X
+    _R1 = config in R1X and r2mode != "only"
     if _R1:
         os.makedirs(f"{OUT}/{config}", exist_ok=True)
         r1 = r1x.before_close(c, S, config, eco, years, f"{OUT}/{config}", r1_cutoff(eco), S0_TO[eco])
@@ -317,6 +393,21 @@ def run(config, eco):
     if _R1:
         out["r1"] = r1
     os.makedirs(f"{OUT}/{config}", exist_ok=True)
+    if r2mode:
+        for k in ("share_above_80_in", "n_required_in", "n_dependent", "n_toplevel", "snapshot_hash",
+                  "n_connected", "wcc_largest_share_connected"):
+            R2[k] = {d.strftime("%Y-%m"): res[m][2][k] for m, d in enumerate(dates) if k in res[m][2]}
+        R2["tr_out_share_ge"] = {d.strftime("%Y-%m"): res[m][2]["tr_out_share_ge"]
+                                 for m, d in enumerate(dates) if "tr_out_share_ge" in res[m][2]}
+        R2["depth_ge"] = {str(k): {d.strftime("%Y-%m"): res[m][2]["depth_ge"][str(k)]
+                                   for m, d in enumerate(dates) if "depth_ge" in res[m][2]} for k in r2x.DEPTH_K}
+        if _R2_FRAME is not None:
+            R2["sample_frame"] = r2x.build_frame(res[_R2_FRAME][2]["frame"], R2_LATEST,
+                                                 f"{OUT}/{config}/{eco}.frame.parquet", dates[_R2_FRAME].strftime("%Y-%m-%d"))
+            os.remove(R2_LATEST)
+        if r2mode == "only":  # the stored output is loaded, "r2" added, written back in the same format
+            out = json.load(open(f"{OUT}/{config}/{eco}.json"))
+        out["r2"] = R2
     json.dump(out, open(f"{OUT}/{config}/{eco}.json", "w"), indent=0, default=str)
     log(config, eco, "done", round(time.time() - t0), "s")
 
