@@ -1,0 +1,1 @@
+{"url": "https://api.deps.dev/v3/systems/NPM/packages/emerald-saturn-cpa291-project/versions/1.0.0:dependencies", "name": "emerald-saturn-cpa291-project", "version": "1.0.0", "attempts": [{"query_utc": "2026-12-10T13:07:04Z", "http": 404, "body": "dependencies not found"}]}

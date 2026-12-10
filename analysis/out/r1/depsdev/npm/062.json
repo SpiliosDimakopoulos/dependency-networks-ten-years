@@ -1,0 +1,1 @@
+{"url": "https://api.deps.dev/v3/systems/NPM/packages/blackbooksbookstore/versions/1.2.3:dependencies", "name": "blackbooksbookstore", "version": "1.2.3", "attempts": [{"query_utc": "2026-12-10T13:06:58Z", "http": 404, "body": "dependencies not found"}]}

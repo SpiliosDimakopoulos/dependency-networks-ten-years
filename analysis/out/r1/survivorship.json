@@ -1,0 +1,170 @@
+{
+ "cargo": {
+  "packages": {
+   "s1": 35583,
+   "absent_in_s2": 759,
+   "share": 0.021330410589326363
+  },
+  "releases_2017_2019": {
+   "s1": 151563,
+   "absent_in_s2": 1266,
+   "share": 0.008352962134557907
+  },
+  "rows_snapshot_2020_01": {
+   "s1_rows": 114760,
+   "s1_distinct_triples": 114743,
+   "note": "S1 runtime rows (with multiplicity) of the 2020-01 snapshot releases; a row is matched if its (package, version, dependency name) triple exists in S2",
+   "source_package_absent": 165,
+   "source_package_absent_share": 0.0014377831997211571,
+   "release_absent_package_present": 14,
+   "release_absent_share": 0.00012199372603694668,
+   "rows_of_matched_releases": 114581,
+   "absent_among_matched": 40,
+   "absent_among_matched_share": 0.00034909801799600285
+  }
+ },
+ "cpan": {
+  "packages": {
+   "s1": 37487,
+   "absent_in_s2": 1471,
+   "share": 0.039240269960252885
+  },
+  "releases_2017_2019": {
+   "s1": 34719,
+   "absent_in_s2": 1443,
+   "share": 0.041562256977447504
+  },
+  "rows_snapshot_2020_01": {
+   "s1_rows": 131225,
+   "s1_distinct_triples": 131219,
+   "note": "S1 runtime rows (with multiplicity) of the 2020-01 snapshot releases; a row is matched if its (package, version, dependency name) triple exists in S2",
+   "source_package_absent": 3786,
+   "source_package_absent_share": 0.028851209754238903,
+   "release_absent_package_present": 0,
+   "release_absent_share": 0.0,
+   "rows_of_matched_releases": 127439,
+   "absent_among_matched": 677,
+   "absent_among_matched_share": 0.0053123455143245
+  }
+ },
+ "cran": {
+  "packages": {
+   "s1": 16692,
+   "absent_in_s2": 2611,
+   "share": 0.15642223819793913
+  },
+  "releases_2017_2019": {
+   "s1": 35114,
+   "absent_in_s2": 2610,
+   "share": 0.07432932733382697
+  },
+  "rows_snapshot_2020_01": {
+   "s1_rows": 76058,
+   "s1_distinct_triples": 75827,
+   "note": "S1 runtime rows (with multiplicity) of the 2020-01 snapshot releases; a row is matched if its (package, version, dependency name) triple exists in S2",
+   "source_package_absent": 11162,
+   "source_package_absent_share": 0.14675642273002182,
+   "release_absent_package_present": 20,
+   "release_absent_share": 0.00026295721686081676,
+   "rows_of_matched_releases": 64876,
+   "absent_among_matched": 1,
+   "absent_among_matched_share": 1.541402059313151e-05
+  }
+ },
+ "npm": {
+  "packages": {
+   "s1": 1273052,
+   "absent_in_s2": 138754,
+   "share": 0.10899319116579684
+  },
+  "releases_2017_2019": {
+   "s1": 8622962,
+   "absent_in_s2": 515548,
+   "share": 0.05978780841200506
+  },
+  "rows_snapshot_2020_01": {
+   "s1_rows": 3784408,
+   "s1_distinct_triples": 3783595,
+   "note": "S1 runtime rows (with multiplicity) of the 2020-01 snapshot releases; a row is matched if its (package, version, dependency name) triple exists in S2",
+   "source_package_absent": 414439,
+   "source_package_absent_share": 0.10951224075205422,
+   "release_absent_package_present": 39031,
+   "release_absent_share": 0.010313634259308193,
+   "rows_of_matched_releases": 3330938,
+   "absent_among_matched": 62,
+   "absent_among_matched_share": 1.8613375571685815e-05
+  }
+ },
+ "nuget": {
+  "packages": {
+   "s1": 197302,
+   "absent_in_s2": 2139,
+   "share": 0.010841248441475505
+  },
+  "releases_2017_2019": {
+   "s1": 1415474,
+   "absent_in_s2": 3100,
+   "share": 0.0021900790830492118
+  },
+  "rows_snapshot_2020_01": {
+   "s1_rows": 393261,
+   "s1_distinct_triples": 391227,
+   "note": "S1 runtime rows (with multiplicity) of the 2020-01 snapshot releases; a row is matched if its (package, version, dependency name) triple exists in S2",
+   "source_package_absent": 3711,
+   "source_package_absent_share": 0.009436481115594987,
+   "release_absent_package_present": 759,
+   "release_absent_share": 0.001930015943609969,
+   "rows_of_matched_releases": 388791,
+   "absent_among_matched": 6,
+   "absent_among_matched_share": 1.5432455998209835e-05
+  }
+ },
+ "packagist": {
+  "packages": {
+   "s1": 208460,
+   "absent_in_s2": 36074,
+   "share": 0.17304998560874987
+  },
+  "releases_2017_2019": {
+   "s1": 1022742,
+   "absent_in_s2": 148472,
+   "share": 0.14517053176656478
+  },
+  "rows_snapshot_2020_01": {
+   "s1_rows": 445476,
+   "s1_distinct_triples": 444708,
+   "note": "S1 runtime rows (with multiplicity) of the 2020-01 snapshot releases; a row is matched if its (package, version, dependency name) triple exists in S2",
+   "source_package_absent": 73286,
+   "source_package_absent_share": 0.16451166841760276,
+   "release_absent_package_present": 8618,
+   "release_absent_share": 0.019345598865034255,
+   "rows_of_matched_releases": 363572,
+   "absent_among_matched": 1307,
+   "absent_among_matched_share": 0.0035948862948741926
+  }
+ },
+ "rubygems": {
+  "packages": {
+   "s1": 161456,
+   "absent_in_s2": 7009,
+   "share": 0.04341120800713507
+  },
+  "releases_2017_2019": {
+   "s1": 284616,
+   "absent_in_s2": 25928,
+   "share": 0.0910981814093375
+  },
+  "rows_snapshot_2020_01": {
+   "s1_rows": 236317,
+   "s1_distinct_triples": 236287,
+   "note": "S1 runtime rows (with multiplicity) of the 2020-01 snapshot releases; a row is matched if its (package, version, dependency name) triple exists in S2",
+   "source_package_absent": 10434,
+   "source_package_absent_share": 0.0441525577931338,
+   "release_absent_package_present": 1302,
+   "release_absent_share": 0.005509548614784378,
+   "rows_of_matched_releases": 224581,
+   "absent_among_matched": 222,
+   "absent_among_matched_share": 0.0009885074872763057
+  }
+ }
+}

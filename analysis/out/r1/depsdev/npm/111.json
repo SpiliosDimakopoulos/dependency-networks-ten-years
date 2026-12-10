@@ -1,0 +1,1 @@
+{"url": "https://api.deps.dev/v3/systems/NPM/packages/mad-living-on/versions/1.0.0:dependencies", "name": "mad-living-on", "version": "1.0.0", "attempts": [{"query_utc": "2026-12-10T13:07:13Z", "http": 404, "body": "dependencies not found"}]}

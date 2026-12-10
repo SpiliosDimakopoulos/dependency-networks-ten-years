@@ -1,0 +1,1 @@
+{"url": "https://api.deps.dev/v3/systems/NPM/packages/solace-glacier-rni070/versions/1.0.0:dependencies", "name": "solace-glacier-rni070", "version": "1.0.0", "attempts": [{"query_utc": "2026-12-10T13:07:30Z", "http": 404, "body": "dependencies not found"}]}

@@ -1,0 +1,1 @@
+{"url": "https://api.deps.dev/v3/systems/NPM/packages/leather-solar/versions/7.94.356:dependencies", "name": "leather-solar", "version": "7.94.356", "attempts": [{"query_utc": "2026-12-10T13:07:11Z", "http": 404, "body": "dependencies not found"}]}

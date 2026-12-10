@@ -1,0 +1,679 @@
+{
+ "eco": "nuget",
+ "median_rows_new_packages_post": 11365,
+ "burst_months": [],
+ "months": {
+  "2012-01": {
+   "new_packages": 250,
+   "dep_rows_of_new": 154
+  },
+  "2012-02": {
+   "new_packages": 351,
+   "dep_rows_of_new": 366
+  },
+  "2012-03": {
+   "new_packages": 370,
+   "dep_rows_of_new": 339
+  },
+  "2012-04": {
+   "new_packages": 330,
+   "dep_rows_of_new": 383
+  },
+  "2012-05": {
+   "new_packages": 403,
+   "dep_rows_of_new": 395
+  },
+  "2012-06": {
+   "new_packages": 322,
+   "dep_rows_of_new": 261
+  },
+  "2012-07": {
+   "new_packages": 386,
+   "dep_rows_of_new": 392
+  },
+  "2012-08": {
+   "new_packages": 596,
+   "dep_rows_of_new": 625
+  },
+  "2012-09": {
+   "new_packages": 396,
+   "dep_rows_of_new": 363
+  },
+  "2012-10": {
+   "new_packages": 451,
+   "dep_rows_of_new": 434
+  },
+  "2012-11": {
+   "new_packages": 415,
+   "dep_rows_of_new": 376
+  },
+  "2012-12": {
+   "new_packages": 449,
+   "dep_rows_of_new": 488
+  },
+  "2013-01": {
+   "new_packages": 496,
+   "dep_rows_of_new": 550
+  },
+  "2013-02": {
+   "new_packages": 600,
+   "dep_rows_of_new": 714
+  },
+  "2013-03": {
+   "new_packages": 600,
+   "dep_rows_of_new": 625
+  },
+  "2013-04": {
+   "new_packages": 522,
+   "dep_rows_of_new": 509
+  },
+  "2013-05": {
+   "new_packages": 622,
+   "dep_rows_of_new": 770
+  },
+  "2013-06": {
+   "new_packages": 693,
+   "dep_rows_of_new": 988
+  },
+  "2013-07": {
+   "new_packages": 541,
+   "dep_rows_of_new": 743
+  },
+  "2013-08": {
+   "new_packages": 803,
+   "dep_rows_of_new": 940
+  },
+  "2013-09": {
+   "new_packages": 506,
+   "dep_rows_of_new": 544
+  },
+  "2013-10": {
+   "new_packages": 967,
+   "dep_rows_of_new": 1254
+  },
+  "2013-11": {
+   "new_packages": 659,
+   "dep_rows_of_new": 741
+  },
+  "2013-12": {
+   "new_packages": 642,
+   "dep_rows_of_new": 725
+  },
+  "2014-01": {
+   "new_packages": 716,
+   "dep_rows_of_new": 888
+  },
+  "2014-02": {
+   "new_packages": 853,
+   "dep_rows_of_new": 1215
+  },
+  "2014-03": {
+   "new_packages": 780,
+   "dep_rows_of_new": 1024
+  },
+  "2014-04": {
+   "new_packages": 849,
+   "dep_rows_of_new": 1011
+  },
+  "2014-05": {
+   "new_packages": 1011,
+   "dep_rows_of_new": 1328
+  },
+  "2014-06": {
+   "new_packages": 710,
+   "dep_rows_of_new": 959
+  },
+  "2014-07": {
+   "new_packages": 891,
+   "dep_rows_of_new": 1182
+  },
+  "2014-08": {
+   "new_packages": 830,
+   "dep_rows_of_new": 1069
+  },
+  "2014-09": {
+   "new_packages": 922,
+   "dep_rows_of_new": 1298
+  },
+  "2014-10": {
+   "new_packages": 935,
+   "dep_rows_of_new": 1208
+  },
+  "2014-11": {
+   "new_packages": 1058,
+   "dep_rows_of_new": 2035
+  },
+  "2014-12": {
+   "new_packages": 801,
+   "dep_rows_of_new": 973
+  },
+  "2015-01": {
+   "new_packages": 1018,
+   "dep_rows_of_new": 1274
+  },
+  "2015-02": {
+   "new_packages": 1000,
+   "dep_rows_of_new": 1301
+  },
+  "2015-03": {
+   "new_packages": 1323,
+   "dep_rows_of_new": 1748
+  },
+  "2015-04": {
+   "new_packages": 1277,
+   "dep_rows_of_new": 1911
+  },
+  "2015-05": {
+   "new_packages": 1302,
+   "dep_rows_of_new": 1710
+  },
+  "2015-06": {
+   "new_packages": 1059,
+   "dep_rows_of_new": 1649
+  },
+  "2015-07": {
+   "new_packages": 1198,
+   "dep_rows_of_new": 2049
+  },
+  "2015-08": {
+   "new_packages": 1219,
+   "dep_rows_of_new": 1856
+  },
+  "2015-09": {
+   "new_packages": 1372,
+   "dep_rows_of_new": 2336
+  },
+  "2015-10": {
+   "new_packages": 1447,
+   "dep_rows_of_new": 2851
+  },
+  "2015-11": {
+   "new_packages": 1404,
+   "dep_rows_of_new": 3162
+  },
+  "2015-12": {
+   "new_packages": 1310,
+   "dep_rows_of_new": 2174
+  },
+  "2016-01": {
+   "new_packages": 1391,
+   "dep_rows_of_new": 3105
+  },
+  "2016-02": {
+   "new_packages": 1288,
+   "dep_rows_of_new": 2717
+  },
+  "2016-03": {
+   "new_packages": 1553,
+   "dep_rows_of_new": 2627
+  },
+  "2016-04": {
+   "new_packages": 1519,
+   "dep_rows_of_new": 3863
+  },
+  "2016-05": {
+   "new_packages": 1818,
+   "dep_rows_of_new": 4321
+  },
+  "2016-06": {
+   "new_packages": 1950,
+   "dep_rows_of_new": 4212
+  },
+  "2016-07": {
+   "new_packages": 1552,
+   "dep_rows_of_new": 3507
+  },
+  "2016-08": {
+   "new_packages": 1698,
+   "dep_rows_of_new": 3675
+  },
+  "2016-09": {
+   "new_packages": 1684,
+   "dep_rows_of_new": 4032
+  },
+  "2016-10": {
+   "new_packages": 1706,
+   "dep_rows_of_new": 3991
+  },
+  "2016-11": {
+   "new_packages": 1813,
+   "dep_rows_of_new": 5247
+  },
+  "2016-12": {
+   "new_packages": 1641,
+   "dep_rows_of_new": 3774
+  },
+  "2017-01": {
+   "new_packages": 1925,
+   "dep_rows_of_new": 4386
+  },
+  "2017-02": {
+   "new_packages": 1732,
+   "dep_rows_of_new": 4368
+  },
+  "2017-03": {
+   "new_packages": 2156,
+   "dep_rows_of_new": 6230
+  },
+  "2017-04": {
+   "new_packages": 1867,
+   "dep_rows_of_new": 5242
+  },
+  "2017-05": {
+   "new_packages": 2381,
+   "dep_rows_of_new": 6407
+  },
+  "2017-06": {
+   "new_packages": 2160,
+   "dep_rows_of_new": 6563
+  },
+  "2017-07": {
+   "new_packages": 2276,
+   "dep_rows_of_new": 5562
+  },
+  "2017-08": {
+   "new_packages": 4613,
+   "dep_rows_of_new": 9011
+  },
+  "2017-09": {
+   "new_packages": 2466,
+   "dep_rows_of_new": 5544
+  },
+  "2017-10": {
+   "new_packages": 2577,
+   "dep_rows_of_new": 7015
+  },
+  "2017-11": {
+   "new_packages": 2694,
+   "dep_rows_of_new": 6596
+  },
+  "2017-12": {
+   "new_packages": 2267,
+   "dep_rows_of_new": 5187
+  },
+  "2018-01": {
+   "new_packages": 2369,
+   "dep_rows_of_new": 5592
+  },
+  "2018-02": {
+   "new_packages": 2389,
+   "dep_rows_of_new": 5724
+  },
+  "2018-03": {
+   "new_packages": 3029,
+   "dep_rows_of_new": 6644
+  },
+  "2018-04": {
+   "new_packages": 3996,
+   "dep_rows_of_new": 8017
+  },
+  "2018-05": {
+   "new_packages": 3105,
+   "dep_rows_of_new": 7821
+  },
+  "2018-06": {
+   "new_packages": 2755,
+   "dep_rows_of_new": 6462
+  },
+  "2018-07": {
+   "new_packages": 2788,
+   "dep_rows_of_new": 6786
+  },
+  "2018-08": {
+   "new_packages": 2949,
+   "dep_rows_of_new": 6771
+  },
+  "2018-09": {
+   "new_packages": 2810,
+   "dep_rows_of_new": 5987
+  },
+  "2018-10": {
+   "new_packages": 3146,
+   "dep_rows_of_new": 7479
+  },
+  "2018-11": {
+   "new_packages": 3180,
+   "dep_rows_of_new": 7535
+  },
+  "2018-12": {
+   "new_packages": 2817,
+   "dep_rows_of_new": 8126
+  },
+  "2019-01": {
+   "new_packages": 2818,
+   "dep_rows_of_new": 7048
+  },
+  "2019-02": {
+   "new_packages": 2847,
+   "dep_rows_of_new": 6762
+  },
+  "2019-03": {
+   "new_packages": 3920,
+   "dep_rows_of_new": 10643
+  },
+  "2019-04": {
+   "new_packages": 3520,
+   "dep_rows_of_new": 9356
+  },
+  "2019-05": {
+   "new_packages": 3749,
+   "dep_rows_of_new": 9433
+  },
+  "2019-06": {
+   "new_packages": 3321,
+   "dep_rows_of_new": 7953
+  },
+  "2019-07": {
+   "new_packages": 3634,
+   "dep_rows_of_new": 9223
+  },
+  "2019-08": {
+   "new_packages": 3583,
+   "dep_rows_of_new": 8074
+  },
+  "2019-09": {
+   "new_packages": 3905,
+   "dep_rows_of_new": 8825
+  },
+  "2019-10": {
+   "new_packages": 4167,
+   "dep_rows_of_new": 9551
+  },
+  "2019-11": {
+   "new_packages": 3678,
+   "dep_rows_of_new": 8928
+  },
+  "2019-12": {
+   "new_packages": 3552,
+   "dep_rows_of_new": 10322
+  },
+  "2020-01": {
+   "new_packages": 3846,
+   "dep_rows_of_new": 8767
+  },
+  "2020-02": {
+   "new_packages": 4167,
+   "dep_rows_of_new": 9003
+  },
+  "2020-03": {
+   "new_packages": 5412,
+   "dep_rows_of_new": 10793
+  },
+  "2020-04": {
+   "new_packages": 4545,
+   "dep_rows_of_new": 14433
+  },
+  "2020-05": {
+   "new_packages": 5029,
+   "dep_rows_of_new": 12915
+  },
+  "2020-06": {
+   "new_packages": 4305,
+   "dep_rows_of_new": 11957
+  },
+  "2020-07": {
+   "new_packages": 4559,
+   "dep_rows_of_new": 11596
+  },
+  "2020-08": {
+   "new_packages": 4595,
+   "dep_rows_of_new": 12687
+  },
+  "2020-09": {
+   "new_packages": 3663,
+   "dep_rows_of_new": 10552
+  },
+  "2020-10": {
+   "new_packages": 3965,
+   "dep_rows_of_new": 10760
+  },
+  "2020-11": {
+   "new_packages": 4208,
+   "dep_rows_of_new": 11965
+  },
+  "2020-12": {
+   "new_packages": 4561,
+   "dep_rows_of_new": 13685
+  },
+  "2021-01": {
+   "new_packages": 4288,
+   "dep_rows_of_new": 11836
+  },
+  "2021-02": {
+   "new_packages": 4076,
+   "dep_rows_of_new": 10211
+  },
+  "2021-03": {
+   "new_packages": 5179,
+   "dep_rows_of_new": 13087
+  },
+  "2021-04": {
+   "new_packages": 4570,
+   "dep_rows_of_new": 11365
+  },
+  "2021-05": {
+   "new_packages": 4094,
+   "dep_rows_of_new": 12738
+  },
+  "2021-06": {
+   "new_packages": 4105,
+   "dep_rows_of_new": 11465
+  },
+  "2021-07": {
+   "new_packages": 3653,
+   "dep_rows_of_new": 10875
+  },
+  "2021-08": {
+   "new_packages": 3957,
+   "dep_rows_of_new": 10802
+  },
+  "2021-09": {
+   "new_packages": 3757,
+   "dep_rows_of_new": 9909
+  },
+  "2021-10": {
+   "new_packages": 4271,
+   "dep_rows_of_new": 11600
+  },
+  "2021-11": {
+   "new_packages": 3906,
+   "dep_rows_of_new": 11460
+  },
+  "2021-12": {
+   "new_packages": 4696,
+   "dep_rows_of_new": 13961
+  },
+  "2022-01": {
+   "new_packages": 4678,
+   "dep_rows_of_new": 14187
+  },
+  "2022-02": {
+   "new_packages": 3742,
+   "dep_rows_of_new": 10176
+  },
+  "2022-03": {
+   "new_packages": 5146,
+   "dep_rows_of_new": 12863
+  },
+  "2022-04": {
+   "new_packages": 4023,
+   "dep_rows_of_new": 10469
+  },
+  "2022-05": {
+   "new_packages": 4141,
+   "dep_rows_of_new": 12254
+  },
+  "2022-06": {
+   "new_packages": 3917,
+   "dep_rows_of_new": 10729
+  },
+  "2022-07": {
+   "new_packages": 3757,
+   "dep_rows_of_new": 11677
+  },
+  "2022-08": {
+   "new_packages": 4229,
+   "dep_rows_of_new": 12372
+  },
+  "2022-09": {
+   "new_packages": 4111,
+   "dep_rows_of_new": 11381
+  },
+  "2022-10": {
+   "new_packages": 3986,
+   "dep_rows_of_new": 11146
+  },
+  "2022-11": {
+   "new_packages": 4386,
+   "dep_rows_of_new": 11160
+  },
+  "2022-12": {
+   "new_packages": 3984,
+   "dep_rows_of_new": 12356
+  },
+  "2023-01": {
+   "new_packages": 4003,
+   "dep_rows_of_new": 11584
+  },
+  "2023-02": {
+   "new_packages": 3802,
+   "dep_rows_of_new": 12105
+  },
+  "2023-03": {
+   "new_packages": 4338,
+   "dep_rows_of_new": 13033
+  },
+  "2023-04": {
+   "new_packages": 4579,
+   "dep_rows_of_new": 12733
+  },
+  "2023-05": {
+   "new_packages": 5070,
+   "dep_rows_of_new": 17675
+  },
+  "2023-06": {
+   "new_packages": 3671,
+   "dep_rows_of_new": 11323
+  },
+  "2023-07": {
+   "new_packages": 4178,
+   "dep_rows_of_new": 12545
+  },
+  "2023-08": {
+   "new_packages": 4356,
+   "dep_rows_of_new": 14147
+  },
+  "2023-09": {
+   "new_packages": 3997,
+   "dep_rows_of_new": 11499
+  },
+  "2023-10": {
+   "new_packages": 5033,
+   "dep_rows_of_new": 13469
+  },
+  "2023-11": {
+   "new_packages": 4553,
+   "dep_rows_of_new": 13881
+  },
+  "2023-12": {
+   "new_packages": 4719,
+   "dep_rows_of_new": 18242
+  },
+  "2024-01": {
+   "new_packages": 4293,
+   "dep_rows_of_new": 13440
+  },
+  "2024-02": {
+   "new_packages": 4178,
+   "dep_rows_of_new": 14671
+  },
+  "2024-03": {
+   "new_packages": 4555,
+   "dep_rows_of_new": 16090
+  },
+  "2024-04": {
+   "new_packages": 5047,
+   "dep_rows_of_new": 17631
+  },
+  "2024-05": {
+   "new_packages": 4535,
+   "dep_rows_of_new": 14893
+  },
+  "2024-06": {
+   "new_packages": 3800,
+   "dep_rows_of_new": 12079
+  },
+  "2024-07": {
+   "new_packages": 4462,
+   "dep_rows_of_new": 14384
+  },
+  "2024-08": {
+   "new_packages": 4258,
+   "dep_rows_of_new": 12814
+  },
+  "2024-09": {
+   "new_packages": 4314,
+   "dep_rows_of_new": 13661
+  },
+  "2024-10": {
+   "new_packages": 4597,
+   "dep_rows_of_new": 12973
+  },
+  "2024-11": {
+   "new_packages": 4379,
+   "dep_rows_of_new": 14898
+  },
+  "2024-12": {
+   "new_packages": 4288,
+   "dep_rows_of_new": 15110
+  },
+  "2025-01": {
+   "new_packages": 4814,
+   "dep_rows_of_new": 16072
+  },
+  "2025-02": {
+   "new_packages": 5115,
+   "dep_rows_of_new": 18647
+  },
+  "2025-03": {
+   "new_packages": 5507,
+   "dep_rows_of_new": 26375
+  },
+  "2025-04": {
+   "new_packages": 5072,
+   "dep_rows_of_new": 21587
+  },
+  "2025-05": {
+   "new_packages": 4819,
+   "dep_rows_of_new": 16782
+  },
+  "2025-06": {
+   "new_packages": 4765,
+   "dep_rows_of_new": 17413
+  },
+  "2025-07": {
+   "new_packages": 4967,
+   "dep_rows_of_new": 15606
+  },
+  "2025-08": {
+   "new_packages": 4984,
+   "dep_rows_of_new": 16423
+  },
+  "2025-09": {
+   "new_packages": 5006,
+   "dep_rows_of_new": 17349
+  },
+  "2025-10": {
+   "new_packages": 5444,
+   "dep_rows_of_new": 23015
+  },
+  "2025-11": {
+   "new_packages": 6451,
+   "dep_rows_of_new": 22100
+  },
+  "2025-12": {
+   "new_packages": 7236,
+   "dep_rows_of_new": 38009
+  }
+ }
+}

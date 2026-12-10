@@ -1,0 +1,1 @@
+{"url": "https://api.deps.dev/v3/systems/NPM/packages/crack-find-lucky/versions/1.0.0:dependencies", "name": "crack-find-lucky", "version": "1.0.0", "attempts": [{"query_utc": "2026-12-10T13:07:01Z", "http": 404, "body": "dependencies not found"}]}

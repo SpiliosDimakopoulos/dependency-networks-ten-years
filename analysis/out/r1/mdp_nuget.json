@@ -1,0 +1,21 @@
+{
+ "eco": "nuget",
+ "source": "s2",
+ "cutoff": "2025-06-30 23:59:59",
+ "load_cutoff": "2025-07-30 23:59:59",
+ "npm_prefix_filter": true,
+ "packages": 456335,
+ "candidates": 551,
+ "mdp": 35,
+ "by_group": 35,
+ "by_singleton": 0,
+ "families": 5,
+ "months_without_threshold": 4,
+ "family_sizes": {
+  "microsoft": 17,
+  "dknet": 11,
+  "onaim": 4,
+  "regsm": 2,
+  "unicontapages": 1
+ }
+}

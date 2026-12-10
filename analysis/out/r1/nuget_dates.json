@@ -1,0 +1,42 @@
+{
+ "unlisted_share_of_a_mismatches": 0.6033665943600868,
+ "unlisted_rule_fired": false,
+ "note": "computed before the configurations; if fired, the unlisted NuGet versions (and their rows) are dropped in s2xu and s2xus; the frozen s2x keeps them, so its NuGet date-based R1.E cells are undetermined",
+ "a": {
+  "matched": 833783,
+  "mismatch": 230500,
+  "classes": {
+   "s2_before_1980": 230443,
+   "s2_later_1_30_days": 7,
+   "s2_later_over_30_days": 20,
+   "s2_earlier_over_1_day": 30
+  },
+  "mismatch_unlisted": 139076,
+  "matched_unlisted": 139076,
+  "matched_with_duplicate_s2_records": 0,
+  "after_rule": {
+   "matched": 603340,
+   "mismatch": 57,
+   "residual_share": 9.447409420890377e-05
+  }
+ },
+ "b": {
+  "matched": 1412374,
+  "mismatch": 253700,
+  "classes": {
+   "s2_before_1980": 253659,
+   "s2_later_1_30_days": 30,
+   "s2_later_over_30_days": 11,
+   "s2_earlier_over_1_day": 0
+  },
+  "mismatch_unlisted": 201349,
+  "matched_unlisted": 201349,
+  "matched_with_duplicate_s2_records": 0,
+  "after_rule": {
+   "matched": 1158715,
+   "mismatch": 41,
+   "residual_share": 3.538402454443068e-05
+  }
+ },
+ "assessable": true
+}

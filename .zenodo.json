@@ -1,0 +1,15 @@
+{
+  "title": "Dependency networks ten years on: code, analysis plan and results",
+  "upload_type": "software",
+  "description": "Code, analysis plan (frozen, with dated amendments) and results for the paper \"What survives of a dependency-network study once data artefacts are controlled? A replication and extension of Decan, Mens and Grosjean (2019) to 2025\". Code under the MIT licence; derived results and figures under CC BY-NC-SA 4.0 (see LICENSE). Source data are not redistributed.",
+  "creators": [
+    {"name": "Dimakopoulos, Spilios", "affiliation": "Independent researcher", "orcid": "0009-0001-4227-3627"}
+  ],
+  "license": "MIT",
+  "keywords": ["software ecosystems", "package dependency networks", "replication", "data quality", "mining software repositories"],
+  "related_identifiers": [
+    {"identifier": "10.1007/s10664-017-9589-y", "relation": "references", "scheme": "doi"},
+    {"identifier": "10.5281/zenodo.1109685", "relation": "requires", "scheme": "doi"},
+    {"identifier": "10.5281/zenodo.3626071", "relation": "requires", "scheme": "doi"}
+  ]
+}

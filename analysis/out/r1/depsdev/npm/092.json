@@ -1,0 +1,1 @@
+{"url": "https://api.deps.dev/v3/systems/NPM/packages/hadianto-kue51-sukiwir/versions/2.3.1:dependencies", "name": "hadianto-kue51-sukiwir", "version": "2.3.1", "attempts": [{"query_utc": "2026-12-10T13:07:07Z", "http": 404, "body": "dependencies not found"}]}

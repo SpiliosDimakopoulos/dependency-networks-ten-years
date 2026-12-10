@@ -1,0 +1,1 @@
+{"url": "https://api.deps.dev/v3/systems/NPM/packages/sad-moccasin-quelea/versions/5.7.8:dependencies", "name": "sad-moccasin-quelea", "version": "5.7.8", "attempts": [{"query_utc": "2026-12-10T13:07:28Z", "http": 404, "body": "dependencies not found"}]}

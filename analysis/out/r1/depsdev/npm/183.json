@@ -1,0 +1,1 @@
+{"url": "https://api.deps.dev/v3/systems/NPM/packages/tomi-lodeh68-ruro/versions/1.1.3:dependencies", "name": "tomi-lodeh68-ruro", "version": "1.1.3", "attempts": [{"query_utc": "2026-12-10T13:07:35Z", "http": 404, "body": "dependencies not found"}]}

@@ -1,0 +1,1 @@
+{"url": "https://api.deps.dev/v3/systems/NPM/packages/%40infinitebrahmanuniverse%2Fnolb-mati/versions/2023.1.28:dependencies", "name": "@infinitebrahmanuniverse/nolb-mati", "version": "2023.1.28", "attempts": [{"query_utc": "2026-12-10T13:06:46Z", "http": 404, "body": "dependencies not found"}]}
