@@ -56,36 +56,54 @@ status start running ""
   set +e
   nfail=0
   if [ "$MODE" = e1 ] || [ "$MODE" = all ]; then
-    for s in $SEEDS; do
+    # R2.1: the seeds are independent and each runs on one core, so E1_JOBS seeds run at once (own work copy, own container
+    # name, own log $SD/seed.log); the outputs per seed are the same as in a sequential run. Default 3 (one seed's container
+    # peaked at 6.9 GB on the S0 data in the server probe of 2026-12-11; 30.6 GB usable on cpx62).
+    case "${E1_JOBS:-3}" in [1-9]|1[0-6]) J=${E1_JOBS:-3} ;; *) J=3 ;; esac      # 1-16, else 3
+    run_seed() {  # run_seed <seed>: shuffle a hard-linked copy of the package, run both notebooks, dump; prints to $SD/seed.log
+      local s=$1 SD T f e START LEFT nb r
       SD=$SHUF/seed_$(printf %02d "$s"); mkdir -p "$SD"
-      if [ -s "$SD/nb_graphs.txt" ] && [ -s "$SD/nb_activity.txt" ]; then echo "seed $s done already"; continue; fi
+      if [ -s "$SD/nb_graphs.txt" ] && [ -s "$SD/nb_activity.txt" ]; then echo "seed $s done already"; return 0; fi
+      rm -f "$SD"/nb_*.txt "$SD/status.txt"          # never mix a dump of an earlier attempt with this one
       T=$W/shuf_$s
-      rm -rf "$T"; cp -al "$PKG" "$T"; rm -rf "$T/graphs"      # hard links: no copy of the data; graph cache dropped
+      rm -rf "$T"
+      cp -al "$PKG" "$T" && rm -rf "$T/graphs" && mkdir "$T/graphs"         || { echo "seed $s: setup failed" | tee -a "$SD/status.txt"; rm -rf "$T"; return 1; }   # hard links: no data copy
+      # (R2.1 fix: the empty graphs/ must exist, helpers.load_graph saves each rebuilt graph with a parent-less mkdir)
       for e in cargo cpan cran npm nuget packagist rubygems; do
         f=$T/data/$e/packages.csv.gz
         [ -f "$f" ] || { echo "seed $s: no $f"; continue; }
-        rm -f "$f.new"; $PY "$HERE/r2_repro.py" shuffle-runs shuffle "$PKG/data/$e/packages.csv.gz" "$f.new" --seed "$s" \
-          && rm -f "$f" && mv "$f.new" "$f"                    # rm first: the hard link to the original is never written
+        rm -f "$f.new"; $PY "$HERE/r2_repro.py" shuffle-runs shuffle "$PKG/data/$e/packages.csv.gz" "$f.new" --seed "$s"           && rm -f "$f" && mv "$f.new" "$f"           || { echo "seed $s: shuffle of $e failed, notebooks not run" | tee -a "$SD/status.txt"; rm -rf "$T"; return 1; }
+          # rm first: the hard link to the original is never written; an unshuffled table never reaches the notebooks
       done
       START=$(date +%s)
       for nb in "Graphs metrics" "Ecosystem activity"; do
         LEFT=$(( RUN_LIMIT - ($(date +%s) - START) ))
         [ $LEFT -le 0 ] && { echo "seed $s $nb: not started, limit used" >> "$SD/status.txt"; continue; }
-        docker rm -f p18nb_run >/dev/null 2>&1
-        timeout "${LEFT}s" docker run --name p18nb_run -v "$T":/pkg -v "$SD":/out -w /pkg/notebooks p18nb:env \
-          jupyter nbconvert --to notebook --execute --allow-errors --ExecutePreprocessor.timeout=-1 \
-            --ExecutePreprocessor.kernel_name=python3 --output-dir /out --output "$nb.executed" "$nb.ipynb"
+        docker rm -f "p18nb_run_$s" >/dev/null 2>&1
+        timeout -k 60 "${LEFT}s" docker run --name "p18nb_run_$s" -v "$T":/pkg -v "$SD":/out -w /pkg/notebooks p18nb:env           jupyter nbconvert --to notebook --execute --allow-errors --ExecutePreprocessor.timeout=-1             --ExecutePreprocessor.kernel_name=python3 --output-dir /out --output "$nb.executed" "$nb.ipynb"
         r=$?
-        [ $r -eq 124 ] && docker kill p18nb_run >/dev/null 2>&1
-        docker rm -f p18nb_run >/dev/null 2>&1
+        { [ $r -eq 124 ] || [ $r -eq 137 ]; } && docker kill "p18nb_run_$s" >/dev/null 2>&1
+        docker rm -f "p18nb_run_$s" >/dev/null 2>&1
         echo "$nb|$r" >> "$SD/status.txt"
       done
       # dump in the saved-dump format (r1_nbcompare.py also writes its compare files into $SD; harmless), drop the notebooks
       $PY "$HERE/r1_nbcompare.py" "$SD" "$HERE/../../sources/original" "$SD" > "$SD/nbcompare.log" 2>&1
       rm -f "$SD"/*.executed.ipynb
       rm -rf "$T"
-      [ -s "$SD/nb_graphs.txt" ] && [ -s "$SD/nb_activity.txt" ] || nfail=$((nfail + 1))
       echo "seed $s finished $(date -u +%H:%M:%S)"
+    }
+    echo "E1: seeds $(echo $SEEDS), $J at a time, start $(date -u +%H:%M:%S)"
+    pids=""
+    for s in $SEEDS; do
+      while [ "$(jobs -rp | wc -l)" -ge "$J" ]; do sleep 5; done
+      mkdir -p "$SHUF/seed_$(printf %02d "$s")"
+      run_seed "$s" > "$SHUF/seed_$(printf %02d "$s")/seed.log" 2>&1 &
+      pids="$pids $!"
+    done
+    for p in $pids; do wait "$p"; done          # explicit pids (a bare wait can hang on other children)
+    for s in $SEEDS; do
+      SD=$SHUF/seed_$(printf %02d "$s"); tail -1 "$SD/seed.log"
+      [ -s "$SD/nb_graphs.txt" ] && [ -s "$SD/nb_activity.txt" ] || nfail=$((nfail + 1))
     done
     echo "E1 seeds with a missing dump: $nfail"
   fi
